@@ -1,0 +1,1001 @@
+transaction_id,employee_id,customer_name,product_category,sale_amount,sale_date,region,quantity
+1,62,Thomas PLC,Support Plan,20575.49,2025-09-07,LATAM,13
+2,86,Johnson-Jones,Support Plan,6513.6,2025-09-06,LATAM,23
+3,68,Cox-Herring,Security Module,7522.55,2025-12-06,North America,5
+4,14,Shelton LLC,Hardware,20510.48,2024-01-30,LATAM,23
+5,181,Berry PLC,Analytics Add-on,3576.48,2024-12-03,North America,16
+6,100,Banks-Wright,Training,3270.84,2024-11-28,EMEA,4
+7,334,"Lopez, Holmes and Mcintyre",Consulting Services,51068.75,2024-04-12,EMEA,25
+8,68,Padilla-Lewis,Consulting Services,24311.02,2024-04-16,LATAM,17
+9,300,"Hendricks, Henry and Martinez",Consulting Services,13727.76,2025-07-08,LATAM,24
+10,489,Thompson-Reeves,Support Plan,24944.48,2026-02-11,North America,22
+11,100,"Ponce, Downs and Contreras",Analytics Add-on,9467.45,2026-06-22,APAC,5
+12,390,"Daniels, Vance and York",Support Plan,21869.54,2025-10-04,APAC,11
+13,86,"Little, Leon and Hicks",Training,11246.56,2025-10-06,North America,8
+14,278,Conner and Sons,Support Plan,9229.43,2024-04-19,LATAM,7
+15,248,Ward PLC,Support Plan,3857.49,2025-12-17,LATAM,21
+16,334,"Anderson, Henson and Jones",Hardware,2562.6,2024-11-30,North America,4
+17,316,"Higgins, Fox and Hammond",Analytics Add-on,4106.96,2024-12-26,APAC,11
+18,423,Martinez LLC,Security Module,10412.38,2026-01-15,North America,22
+19,33,Owens-Holmes,Training,4093.55,2025-08-04,EMEA,19
+20,58,"Bowman, White and Burch",Analytics Add-on,4748.54,2024-04-26,APAC,2
+21,497,Guerra PLC,Analytics Add-on,29384.11,2025-01-26,LATAM,23
+22,339,Martin Ltd,Consulting Services,4857.96,2024-05-18,APAC,3
+23,86,"Jacobson, Singleton and King",Support Plan,2436.0,2024-07-23,EMEA,10
+24,423,"Hill, Weber and Mendez",Hardware,11080.19,2025-07-29,APAC,11
+25,390,"Jackson, David and Moore",Support Plan,57261.6,2024-03-25,North America,24
+26,225,"Winters, Morgan and Bradshaw",Hardware,6946.02,2025-08-19,LATAM,3
+27,489,Miller Ltd,Consulting Services,3696.4,2024-02-07,North America,20
+28,14,Curtis-Wang,Software License,8881.91,2025-11-29,EMEA,23
+29,414,"Johnson, Small and Gardner",Training,15976.32,2025-01-12,EMEA,12
+30,316,Webb-Ballard,Training,9434.75,2025-08-04,North America,5
+31,33,Chavez-Barker,Training,22301.51,2025-09-12,North America,11
+32,227,Washington-Harris,Hardware,56094.01,2024-05-23,LATAM,23
+33,402,Hensley-Flores,Security Module,15849.1,2025-07-03,EMEA,17
+34,316,Hester-Anderson,Hardware,4050.18,2026-06-14,North America,6
+35,224,"Rodriguez, Allen and Martinez",Software License,31118.88,2024-12-01,North America,24
+36,225,Davis LLC,Analytics Add-on,2411.64,2025-02-11,EMEA,2
+37,205,"Barnes, Estes and Barrera",Analytics Add-on,2809.04,2026-05-06,EMEA,2
+38,283,"Griffith, Lee and Moore",Cloud Storage,8558.64,2026-01-07,APAC,8
+39,68,Jimenez-Parker,Software License,18304.22,2026-06-21,EMEA,19
+40,224,Wagner-Levy,Analytics Add-on,41725.82,2024-01-21,North America,17
+41,402,Williams-Campbell,Training,19451.4,2024-07-13,APAC,10
+42,86,"Chambers, Mitchell and Smith",Cloud Storage,21042.54,2025-06-25,EMEA,18
+43,248,Khan Ltd,Support Plan,37468.76,2024-04-07,LATAM,19
+44,316,Diaz-Morales,Support Plan,46189.95,2024-11-27,EMEA,19
+45,193,Cox LLC,Software License,2334.37,2025-05-31,EMEA,1
+46,423,"Cole, Pierce and Bryan",Software License,19296.72,2024-03-07,APAC,12
+47,14,"Wilson, Hester and Long",Training,41509.75,2025-07-18,North America,25
+48,223,Grant-Diaz,Analytics Add-on,41796.71,2025-12-21,LATAM,17
+49,62,"Hicks, Porter and Williams",Hardware,8967.75,2024-05-10,North America,5
+50,224,Brock-Stone,Cloud Storage,18053.83,2024-05-04,LATAM,17
+51,86,"Taylor, Velazquez and Flores",Consulting Services,5399.04,2024-05-14,LATAM,19
+52,68,"Stevenson, Evans and Rogers",Analytics Add-on,27382.04,2024-12-22,EMEA,19
+53,225,"Burns, Hart and Wells",Cloud Storage,6894.3,2026-01-20,LATAM,10
+54,283,Nunez-Whitney,Support Plan,12751.86,2024-01-16,North America,11
+55,219,"Wiggins, Soto and Carlson",Hardware,9804.25,2025-06-12,EMEA,5
+56,100,"Patton, Parsons and Lane",Cloud Storage,6908.64,2024-08-28,LATAM,6
+57,173,"Castillo, Warren and Griffith",Support Plan,16700.4,2025-10-15,LATAM,18
+58,278,Hernandez-Becker,Hardware,10489.05,2025-12-02,North America,15
+59,204,"Rodriguez, Smith and Edwards",Software License,17497.26,2024-01-29,EMEA,22
+60,283,"Harris, Shaw and Carr",Support Plan,1367.35,2024-05-17,APAC,5
+61,339,"Luna, Thornton and Stone",Training,2888.81,2025-03-03,APAC,17
+62,205,"Mendoza, Bennett and Frye",Security Module,2382.64,2025-05-23,EMEA,1
+63,100,"Peterson, Gomez and Ingram",Consulting Services,4495.05,2025-02-20,North America,15
+64,14,"Lara, Baker and Washington",Support Plan,4168.82,2025-10-15,EMEA,2
+65,219,Grant-Walker,Hardware,12505.87,2026-05-17,APAC,13
+66,68,Wise-Bush,Support Plan,2493.05,2026-05-31,LATAM,1
+67,181,Stewart-Bailey,Cloud Storage,6802.32,2025-09-17,North America,3
+68,58,"Hill, Martinez and Rhodes",Analytics Add-on,2610.9,2026-04-25,LATAM,15
+69,414,Cardenas-Blevins,Analytics Add-on,987.69,2024-12-10,EMEA,1
+70,300,Williams-Moses,Training,15927.45,2025-12-29,APAC,7
+71,391,Douglas-Burgess,Support Plan,674.45,2024-03-12,APAC,5
+72,414,"Nelson, Hoffman and Nelson",Security Module,30979.34,2024-07-12,North America,14
+73,86,"Matthews, Sanchez and Santiago",Analytics Add-on,8895.51,2024-04-08,EMEA,9
+74,421,"Hall, Garcia and Rivera",Software License,12762.8,2025-04-26,LATAM,8
+75,300,"Townsend, Smith and Pierce",Security Module,22145.12,2025-03-03,APAC,16
+76,437,Delgado-Gilmore,Training,14244.81,2026-04-21,EMEA,17
+77,33,"Gonzalez, Maynard and Morris",Software License,16642.34,2025-03-06,APAC,11
+78,62,Pearson and Sons,Support Plan,21553.76,2025-08-08,EMEA,16
+79,100,"Jefferson, Johnson and Dorsey",Training,13274.56,2025-04-29,North America,8
+80,224,Peck Inc,Analytics Add-on,40354.86,2025-01-13,APAC,19
+81,205,French-Lopez,Cloud Storage,3777.3,2026-06-22,APAC,6
+82,466,Mcdowell-Smith,Cloud Storage,1773.46,2025-11-09,EMEA,1
+83,437,Hebert LLC,Security Module,14699.37,2025-05-29,APAC,7
+84,205,"Daniels, Snyder and Mays",Software License,2288.16,2024-09-14,EMEA,16
+85,483,Nelson-Lamb,Security Module,790.56,2026-02-10,North America,8
+86,296,"Stevens, Scott and Lopez",Consulting Services,10871.8,2024-10-26,APAC,20
+87,205,Bradley-Todd,Consulting Services,2155.01,2025-10-29,EMEA,11
+88,173,"Prince, Wilcox and Robertson",Hardware,36696.88,2024-06-07,APAC,17
+89,339,"Davis, Holden and Woods",Training,5653.07,2024-03-19,APAC,19
+90,181,Green and Sons,Analytics Add-on,11065.56,2026-04-27,LATAM,6
+91,283,Finley-Turner,Cloud Storage,10695.6,2025-02-08,EMEA,6
+92,466,Green LLC,Training,5862.24,2025-10-16,EMEA,6
+93,205,Contreras Group,Analytics Add-on,1305.6,2025-09-19,North America,24
+94,205,Parks-Leblanc,Support Plan,16592.6,2024-10-04,North America,20
+95,414,Vaughn-Fowler,Hardware,4306.8,2026-03-15,EMEA,5
+96,300,Mendez-Robinson,Hardware,5074.52,2026-05-02,APAC,11
+97,391,Gibson PLC,Support Plan,699.77,2024-05-01,North America,1
+98,300,"Dunn, Ruiz and Medina",Software License,17803.8,2024-12-04,North America,9
+99,334,Gill Ltd,Consulting Services,27672.45,2025-08-24,LATAM,15
+100,414,Fox PLC,Analytics Add-on,11836.76,2025-11-14,North America,13
+101,412,Stark Inc,Support Plan,31252.72,2025-09-29,EMEA,19
+102,391,"Leach, Harris and Herrera",Software License,6024.09,2024-02-25,APAC,3
+103,33,"Ramos, Frazier and Love",Hardware,7587.36,2024-05-29,North America,11
+104,296,"Griffin, Brown and Anderson",Consulting Services,13352.58,2025-03-18,North America,6
+105,425,"Brown, Ford and Roman",Security Module,2633.94,2025-01-11,North America,3
+106,390,Scott-Smith,Analytics Add-on,9539.04,2025-10-17,EMEA,21
+107,62,Williams LLC,Support Plan,3444.72,2024-07-16,LATAM,4
+108,425,"Mcknight, Michael and Jones",Training,55623.84,2025-09-26,APAC,24
+109,278,Mitchell and Sons,Analytics Add-on,2279.92,2026-04-26,LATAM,8
+110,193,"Good, Brewer and Fisher",Analytics Add-on,1868.06,2025-11-27,North America,2
+111,248,West-Stark,Security Module,34792.34,2026-06-18,EMEA,22
+112,100,Vega Ltd,Training,557.03,2024-12-08,North America,1
+113,412,Valdez LLC,Analytics Add-on,3221.88,2026-03-03,LATAM,4
+114,414,"Long, Anderson and Irwin",Analytics Add-on,15383.72,2024-04-17,EMEA,22
+115,316,Good Group,Security Module,12415.39,2026-01-26,North America,13
+116,227,"Coleman, Gray and Hall",Support Plan,17840.85,2025-09-02,APAC,15
+117,437,Hill Ltd,Hardware,840.54,2025-02-21,North America,2
+118,300,Pacheco Group,Support Plan,19156.86,2025-11-24,North America,18
+119,334,Allen Inc,Security Module,18286.05,2025-07-11,EMEA,17
+120,412,Griffin Ltd,Software License,2434.4,2024-04-01,EMEA,10
+121,173,Sanchez Inc,Consulting Services,28753.75,2025-09-29,EMEA,25
+122,219,Fernandez Inc,Hardware,772.8,2024-12-30,LATAM,5
+123,219,Young-Hendricks,Training,8658.3,2024-05-06,APAC,21
+124,68,"Harper, Chambers and Flores",Analytics Add-on,3002.52,2025-06-05,APAC,3
+125,231,Odom PLC,Software License,19932.33,2024-09-30,LATAM,17
+126,173,Hill-Hawkins,Hardware,5832.68,2024-07-19,North America,14
+127,437,"Buck, Garrett and Simmons",Training,7435.75,2025-06-20,APAC,25
+128,369,David-Powers,Security Module,8896.14,2025-03-25,LATAM,9
+129,58,Horton-Russell,Consulting Services,4348.56,2025-12-12,LATAM,6
+130,58,Webster Group,Cloud Storage,28982.98,2024-09-28,EMEA,13
+131,62,Turner Ltd,Training,29142.72,2024-08-06,APAC,24
+132,33,Melendez-Hart,Training,22578.6,2024-05-10,APAC,11
+133,231,"Moreno, Price and Scott",Hardware,34442.88,2026-05-26,EMEA,16
+134,181,Nielsen LLC,Security Module,24368.4,2024-10-26,APAC,10
+135,231,"Calderon, Williams and Bennett",Hardware,25706.16,2024-03-24,EMEA,24
+136,391,Russo and Sons,Analytics Add-on,16015.37,2025-07-02,LATAM,7
+137,421,"Ramsey, Hansen and Mendoza",Consulting Services,24737.88,2025-12-30,North America,12
+138,278,Turner-Stout,Consulting Services,29707.95,2026-02-26,North America,23
+139,205,Hayden Inc,Support Plan,15359.33,2024-07-10,North America,7
+140,225,Rocha-Dominguez,Cloud Storage,2336.6,2025-11-07,EMEA,2
+141,231,Herman-Arnold,Analytics Add-on,24811.08,2025-09-29,North America,12
+142,33,Owens-Wong,Security Module,7700.32,2025-12-03,EMEA,8
+143,412,Hunt-Crawford,Cloud Storage,26614.63,2024-10-06,EMEA,19
+144,227,"Harrison, Franco and Rocha",Hardware,50055.12,2024-03-30,APAC,24
+145,33,Williams-Shields,Support Plan,2231.45,2024-12-01,EMEA,13
+146,224,Green PLC,Analytics Add-on,12242.78,2025-11-02,North America,22
+147,14,Phillips-Gonzalez,Consulting Services,36531.36,2025-06-08,North America,16
+148,224,"Whitaker, Porter and Pena",Training,13863.96,2024-07-27,APAC,9
+149,390,Hines-Burns,Security Module,27773.07,2025-09-12,APAC,13
+150,223,"Henry, Jackson and Norton",Analytics Add-on,11853.9,2025-10-17,North America,15
+151,14,"Payne, White and Preston",Cloud Storage,42476.2,2024-06-02,APAC,17
+152,278,Warren Inc,Hardware,6926.92,2026-06-16,APAC,22
+153,231,"Williams, Smith and Taylor",Training,17778.39,2026-05-06,APAC,21
+154,278,Mann Inc,Support Plan,2921.31,2025-07-25,North America,7
+155,483,Brooks-Williamson,Consulting Services,21687.9,2024-07-17,North America,13
+156,414,"Durham, Hopkins and Smith",Analytics Add-on,6855.9,2025-08-27,LATAM,10
+157,334,Smith-Moreno,Support Plan,3276.72,2025-04-27,APAC,24
+158,224,Smith-Li,Security Module,29916.92,2024-09-05,APAC,22
+159,416,Rodriguez Inc,Consulting Services,21212.8,2025-09-02,APAC,10
+160,100,Lee PLC,Training,5815.36,2025-04-20,EMEA,16
+161,296,Adams-Sanders,Cloud Storage,5644.38,2024-08-16,EMEA,21
+162,278,Stevens-Sanchez,Cloud Storage,27731.48,2024-12-03,APAC,14
+163,227,Sutton-Abbott,Hardware,14638.17,2025-09-23,LATAM,19
+164,62,"Malone, Davis and Gray",Hardware,31074.96,2025-08-15,LATAM,21
+165,219,Walsh Ltd,Analytics Add-on,5840.35,2025-05-15,APAC,17
+166,369,Bruce-Newman,Consulting Services,4367.16,2024-06-04,EMEA,2
+167,219,Jacobson Inc,Security Module,11577.72,2024-10-27,EMEA,11
+168,283,"Clay, Alvarez and Williams",Hardware,11313.01,2024-07-27,LATAM,23
+169,296,Lam-Elliott,Cloud Storage,51812.67,2024-03-08,North America,21
+170,14,Smith-Clark,Consulting Services,10802.1,2024-01-30,EMEA,15
+171,414,"Nicholson, Hickman and Evans",Consulting Services,49009.75,2024-05-10,LATAM,25
+172,497,"Davenport, Price and Mosley",Security Module,14536.34,2025-05-25,LATAM,14
+173,14,"Taylor, Hinton and Ramsey",Cloud Storage,2715.54,2024-10-27,North America,2
+174,283,Brown-Kim,Support Plan,52285.25,2025-03-29,North America,25
+175,14,Jacobs-Austin,Support Plan,38793.93,2026-01-29,APAC,21
+176,278,Johnson-Nelson,Training,1508.2,2025-06-23,EMEA,5
+177,68,Perez-Tran,Training,1561.2,2026-06-18,LATAM,2
+178,421,Frazier Ltd,Analytics Add-on,26681.8,2024-12-06,EMEA,20
+179,296,"Phillips, Wright and Jones",Support Plan,14882.56,2024-12-10,EMEA,16
+180,339,Dawson-Walters,Consulting Services,609.62,2024-08-30,EMEA,1
+181,33,Ward-Davis,Hardware,24440.65,2025-11-01,APAC,19
+182,58,Ward-Nelson,Training,28567.89,2026-05-04,North America,13
+183,483,Jordan PLC,Software License,3343.66,2024-04-30,North America,2
+184,173,Garcia-Davis,Hardware,15939.98,2025-05-17,APAC,14
+185,412,"George, Nguyen and Cruz",Software License,9778.68,2025-05-17,APAC,23
+186,369,Maxwell-Hardy,Training,6542.8,2024-09-21,EMEA,22
+187,369,Armstrong and Sons,Hardware,5213.52,2025-05-21,APAC,4
+188,173,Taylor LLC,Support Plan,5077.84,2025-09-12,APAC,4
+189,421,Brown Group,Analytics Add-on,6488.37,2024-08-31,APAC,7
+190,204,Washington-Jones,Support Plan,2785.88,2024-09-07,LATAM,2
+191,296,Le Group,Hardware,453.68,2024-08-16,North America,8
+192,437,Ellis and Sons,Hardware,27732.1,2025-06-21,North America,22
+193,100,Cook-Oliver,Security Module,14657.67,2024-10-03,APAC,9
+194,227,Alexander-Jordan,Consulting Services,2590.5,2025-12-29,North America,15
+195,248,"Mccann, Taylor and Flores",Cloud Storage,24166.92,2026-01-16,LATAM,12
+196,173,Mendoza and Sons,Software License,8542.2,2026-05-08,North America,4
+197,181,Carter-Neal,Cloud Storage,35984.08,2026-05-23,APAC,22
+198,391,"Casey, Nguyen and Ramirez",Hardware,14147.2,2025-03-20,APAC,20
+199,296,Wilson-Elliott,Analytics Add-on,1973.34,2025-12-12,LATAM,6
+200,231,"White, Saunders and Johnson",Security Module,22623.38,2025-06-20,LATAM,13
+201,204,"Clark, Salinas and Guerra",Software License,1498.6,2025-10-20,EMEA,4
+202,100,Chambers-Taylor,Security Module,31955.14,2024-03-03,LATAM,14
+203,205,Hopkins-Espinoza,Cloud Storage,19607.8,2024-10-01,North America,20
+204,181,Cole PLC,Hardware,36879.68,2025-12-15,LATAM,16
+205,391,Ferguson-Mclean,Cloud Storage,410.34,2025-03-10,North America,2
+206,421,Stephens-Gibbs,Support Plan,46797.0,2026-02-26,APAC,25
+207,421,"Wheeler, Rocha and Rodriguez",Hardware,29515.23,2024-11-21,LATAM,17
+208,225,"Kelly, Holland and Williams",Analytics Add-on,14353.44,2024-08-12,EMEA,16
+209,425,"Lucas, Rasmussen and Rivera",Consulting Services,3673.8,2026-06-10,LATAM,20
+210,414,Smith LLC,Security Module,1400.52,2025-12-22,APAC,6
+211,225,"Stone, Carpenter and Johnston",Software License,26695.46,2024-07-20,EMEA,11
+212,425,Ford-Frazier,Support Plan,20530.86,2025-02-07,North America,21
+213,402,Cooper Inc,Security Module,30196.35,2025-09-17,North America,15
+214,414,Perry-Nixon,Security Module,12365.25,2025-03-13,North America,15
+215,100,"Thomas, Collins and Gibson",Software License,13782.99,2024-04-15,North America,13
+216,483,Bailey-Davis,Support Plan,32239.4,2024-07-06,LATAM,20
+217,296,Flores-Evans,Support Plan,24864.12,2025-10-16,LATAM,12
+218,296,Johnson LLC,Security Module,34743.06,2026-01-04,APAC,18
+219,391,"Marsh, Spears and Yang",Support Plan,1154.88,2025-08-10,North America,4
+220,296,"Moore, Castro and Mullen",Training,24998.64,2025-04-12,APAC,12
+221,100,Soto-Lopez,Security Module,4494.7,2024-07-29,EMEA,2
+222,369,Johnson-Mendez,Support Plan,2692.04,2025-08-18,EMEA,4
+223,173,"Jordan, Smith and Lewis",Support Plan,7516.47,2024-06-27,APAC,13
+224,100,"Stokes, Brown and Garcia",Hardware,26636.25,2024-09-09,LATAM,25
+225,402,Diaz and Sons,Consulting Services,32864.04,2026-03-01,LATAM,22
+226,14,Lambert-Burns,Analytics Add-on,31513.24,2025-02-18,LATAM,17
+227,416,Harper-Carr,Consulting Services,57671.25,2026-05-25,EMEA,25
+228,181,Bell-Ellis,Cloud Storage,3996.56,2025-06-15,LATAM,4
+229,369,"Mccarthy, Evans and Mendez",Support Plan,45879.6,2024-06-05,APAC,20
+230,339,Edwards and Sons,Security Module,26704.7,2024-03-17,EMEA,11
+231,181,Brooks and Sons,Training,21366.52,2024-10-03,APAC,14
+232,425,Carlson-Andrews,Support Plan,12232.29,2025-04-07,APAC,21
+233,300,Reid-Steele,Consulting Services,8251.1,2025-01-18,APAC,22
+234,173,Peters Group,Security Module,22824.5,2025-08-07,LATAM,25
+235,423,Edwards Group,Analytics Add-on,21998.2,2024-09-18,North America,10
+236,421,Crane-Washington,Consulting Services,447.68,2025-07-15,North America,4
+237,62,Maynard-Wagner,Consulting Services,4928.7,2024-06-25,APAC,7
+238,227,"Vasquez, Mckinney and Wallace",Training,10532.45,2025-03-24,EMEA,5
+239,423,"Johnson, Juarez and Carter",Security Module,1857.54,2024-05-31,North America,2
+240,489,"Roberts, Norman and Cunningham",Support Plan,40958.72,2024-09-06,LATAM,22
+241,225,Dunn-Wilson,Training,33516.35,2025-11-30,North America,17
+242,334,"Morrow, Richardson and Carson",Cloud Storage,13917.67,2024-04-13,North America,13
+243,14,"Alexander, Robinson and Coleman",Security Module,15978.96,2024-02-07,EMEA,24
+244,497,"Potter, Evans and Kidd",Cloud Storage,41132.97,2025-10-28,EMEA,23
+245,219,Atkins-Miller,Hardware,11496.0,2025-02-11,EMEA,10
+246,205,Rowe and Sons,Analytics Add-on,31414.08,2026-02-22,North America,24
+247,390,"Matthews, Bell and Page",Consulting Services,12723.03,2024-07-09,EMEA,9
+248,466,Jensen and Sons,Security Module,574.47,2025-07-27,EMEA,9
+249,58,Hudson PLC,Software License,11625.7,2026-01-07,APAC,5
+250,414,"Jackson, Werner and Carter",Hardware,26559.91,2024-09-11,APAC,19
+251,421,"Duke, Shelton and Davis",Hardware,19156.96,2025-06-02,EMEA,8
+252,369,Sellers-Riddle,Hardware,24583.32,2026-05-22,APAC,18
+253,224,Miles and Sons,Cloud Storage,11726.19,2026-02-24,APAC,7
+254,248,"Morris, Wright and Bridges",Security Module,16647.82,2024-08-14,North America,7
+255,173,Ray LLC,Support Plan,19749.84,2024-12-21,EMEA,22
+256,58,Hayes-Schultz,Analytics Add-on,48837.14,2025-07-22,North America,22
+257,334,Powell Ltd,Training,12362.22,2026-03-08,North America,9
+258,421,Gibson-Freeman,Security Module,24216.25,2024-09-09,LATAM,25
+259,58,"Davis, Stanton and Reid",Support Plan,22507.9,2025-06-11,APAC,10
+260,416,Flynn Group,Consulting Services,7119.36,2025-09-23,North America,3
+261,497,Summers-Simpson,Support Plan,1699.23,2024-07-16,LATAM,3
+262,100,Morgan-Lane,Analytics Add-on,9572.5,2024-10-19,North America,7
+263,193,Kramer-Shannon,Cloud Storage,1175.1,2025-05-27,North America,1
+264,86,Garcia Group,Training,548.88,2025-11-21,North America,3
+265,437,Alexander Inc,Analytics Add-on,18255.36,2024-01-15,LATAM,8
+266,391,Harris-Barker,Cloud Storage,21858.9,2026-06-17,North America,21
+267,334,"Turner, Baxter and Mcdowell",Software License,7476.7,2024-04-29,North America,22
+268,466,Wright-Watson,Hardware,3534.32,2024-03-25,APAC,2
+269,416,Williams Ltd,Training,3040.4,2026-03-29,North America,4
+270,248,"Fischer, Patterson and Davis",Analytics Add-on,58009.75,2024-10-03,LATAM,25
+271,33,Woods and Sons,Support Plan,6927.84,2024-03-27,EMEA,16
+272,339,"Frazier, Smith and Dominguez",Consulting Services,13908.6,2025-06-21,APAC,18
+273,316,Benson-Woods,Consulting Services,1406.13,2026-01-10,North America,1
+274,58,Cross Inc,Analytics Add-on,1453.16,2024-07-26,North America,1
+275,278,Ibarra-Taylor,Cloud Storage,13183.31,2024-04-03,EMEA,7
+276,369,May Ltd,Consulting Services,44857.47,2025-12-01,EMEA,21
+277,205,"Elliott, Bishop and Martin",Training,12490.96,2024-05-09,EMEA,8
+278,173,Fuller and Sons,Software License,10163.4,2024-11-14,LATAM,6
+279,425,"Parks, Heath and Miller",Hardware,2286.3,2026-04-13,APAC,3
+280,100,Lawrence Group,Security Module,12793.83,2024-04-01,APAC,7
+281,300,Edwards-Taylor,Support Plan,8473.35,2024-11-14,North America,5
+282,248,Wright PLC,Support Plan,4420.6,2024-09-07,APAC,20
+283,414,"Mitchell, Pugh and Johnson",Training,12816.75,2025-06-27,EMEA,15
+284,437,Harris-Lawson,Cloud Storage,17917.19,2026-02-06,LATAM,19
+285,204,Phillips-Brown,Support Plan,817.38,2024-06-19,LATAM,1
+286,231,Simpson Inc,Cloud Storage,4548.6,2026-03-24,LATAM,12
+287,402,"Wheeler, Rice and Levine",Training,13933.8,2024-08-06,LATAM,15
+288,425,Anderson-Valencia,Hardware,1922.56,2026-06-13,APAC,4
+289,181,Payne-Thompson,Hardware,9562.68,2025-05-29,North America,18
+290,33,Smith Inc,Analytics Add-on,27157.16,2025-03-02,EMEA,17
+291,58,Williams Inc,Security Module,12393.18,2024-01-13,EMEA,18
+292,316,Hunter-Fuller,Training,7762.3,2026-05-09,EMEA,13
+293,402,Henderson-Morales,Analytics Add-on,22108.67,2025-03-29,APAC,17
+294,416,"Jensen, Ramirez and Collins",Consulting Services,1673.56,2025-08-03,EMEA,1
+295,391,Mccann and Sons,Consulting Services,2933.46,2025-04-08,LATAM,6
+296,300,Willis-Hines,Security Module,1172.22,2025-04-30,EMEA,2
+297,68,"Jones, Hale and Blair",Software License,8596.08,2025-08-11,EMEA,9
+298,421,Sanchez Group,Security Module,12009.96,2026-02-05,North America,12
+299,58,"Lynch, Parker and Harmon",Training,17723.37,2024-04-15,APAC,21
+300,466,Smith and Sons,Analytics Add-on,26044.02,2025-11-02,LATAM,18
+301,316,Crawford LLC,Hardware,31362.73,2025-09-27,APAC,19
+302,334,"Green, Watson and Brady",Cloud Storage,10520.88,2025-04-18,APAC,8
+303,414,"Tanner, Wise and Johnson",Software License,35577.12,2026-03-02,EMEA,16
+304,391,Warren-Baker,Training,3680.88,2026-01-01,EMEA,6
+305,193,"Jones, Gibson and Ward",Hardware,2613.18,2026-06-02,EMEA,6
+306,369,"Jackson, Moore and Ayala",Security Module,19960.93,2025-03-28,LATAM,11
+307,412,"Sharp, Perez and Hicks",Analytics Add-on,10482.08,2026-03-21,North America,7
+308,225,Sanchez Group,Consulting Services,726.64,2024-02-09,EMEA,2
+309,497,White Inc,Consulting Services,2482.34,2024-11-25,North America,17
+310,204,"Yang, Barnes and Morris",Analytics Add-on,20789.91,2025-05-15,North America,9
+311,248,"Flores, Mckenzie and Duncan",Security Module,1741.95,2025-01-12,LATAM,3
+312,204,"Winters, White and Brock",Consulting Services,16675.12,2024-04-18,EMEA,8
+313,489,Jones-Marshall,Consulting Services,28632.34,2026-06-08,APAC,22
+314,402,Murphy-Tran,Support Plan,29939.2,2024-09-12,LATAM,20
+315,334,Carter LLC,Support Plan,1580.0,2024-01-08,LATAM,5
+316,193,Marshall PLC,Security Module,5718.6,2025-11-01,North America,20
+317,423,Oconnor PLC,Hardware,32186.78,2026-05-30,LATAM,17
+318,181,Hernandez Group,Software License,27425.0,2025-11-19,LATAM,20
+319,421,"Reed, Franco and Wiley",Software License,13403.88,2024-01-22,LATAM,14
+320,224,Blake Group,Analytics Add-on,31750.56,2026-05-11,APAC,16
+321,466,"Parker, Harris and Bird",Hardware,54582.0,2026-02-08,LATAM,24
+322,181,Kaufman and Sons,Support Plan,10971.0,2025-01-15,North America,9
+323,248,Williams and Sons,Analytics Add-on,43961.6,2025-10-06,APAC,20
+324,219,"Gutierrez, Huang and Ellis",Software License,1787.41,2026-03-23,North America,1
+325,421,"Davis, Anderson and Wilkins",Support Plan,968.82,2025-11-08,APAC,1
+326,369,"Brown, Bates and Anderson",Analytics Add-on,3733.56,2024-03-08,APAC,12
+327,227,Howe-Long,Cloud Storage,19579.14,2024-09-21,APAC,18
+328,339,Stewart-Nelson,Security Module,13726.25,2026-01-23,EMEA,25
+329,316,Taylor PLC,Training,25371.54,2024-03-08,APAC,18
+330,437,Martin Group,Analytics Add-on,23361.36,2024-04-08,EMEA,12
+331,173,Herrera and Sons,Consulting Services,14710.56,2024-10-11,North America,24
+332,223,Baker-Wilson,Cloud Storage,17533.29,2025-02-13,North America,17
+333,204,"Torres, Bush and Morrison",Software License,31371.6,2024-05-22,North America,13
+334,193,Hernandez-Dawson,Analytics Add-on,37093.76,2024-07-13,North America,16
+335,68,Palmer-Byrd,Hardware,5340.06,2026-05-27,North America,9
+336,334,Johnson Group,Training,20204.86,2024-08-23,North America,13
+337,205,"Adkins, Wright and Murray",Software License,26485.2,2026-02-13,EMEA,21
+338,421,Martinez Inc,Support Plan,5271.3,2025-12-29,EMEA,10
+339,58,Anderson Group,Software License,7634.16,2026-01-22,EMEA,12
+340,86,"Pace, Miller and Willis",Cloud Storage,17641.8,2024-12-03,LATAM,9
+341,339,Johnson Inc,Software License,10274.44,2026-04-11,North America,19
+342,86,"Ramos, Anderson and Stein",Cloud Storage,13446.18,2024-06-28,APAC,18
+343,231,Martinez-Dunlap,Support Plan,12284.72,2026-01-21,LATAM,8
+344,339,"Hamilton, Ramsey and Crawford",Consulting Services,1166.6,2024-02-15,LATAM,19
+345,416,Thompson-Lewis,Training,5674.6,2024-12-12,APAC,4
+346,173,Griffin-Hernandez,Training,40696.98,2024-06-18,LATAM,17
+347,334,"Sanchez, Phillips and Jenkins",Support Plan,23462.91,2025-07-10,APAC,19
+348,402,Miller Group,Software License,25932.94,2025-05-13,LATAM,22
+349,173,Day PLC,Support Plan,1939.59,2024-05-04,EMEA,9
+350,283,"Norton, Mayo and Casey",Software License,33471.76,2024-08-13,APAC,14
+351,225,"Harrington, Cooper and Cunningham",Cloud Storage,2778.7,2024-11-21,North America,10
+352,425,White-Flores,Cloud Storage,7305.36,2024-10-18,EMEA,6
+353,437,Brown-Frey,Support Plan,4480.38,2024-07-17,LATAM,9
+354,219,"Key, Dickson and Garcia",Training,14814.4,2025-04-24,EMEA,8
+355,224,Ferguson-Moody,Cloud Storage,14669.2,2025-08-18,EMEA,7
+356,100,Johnston Group,Security Module,9217.84,2025-10-29,North America,4
+357,423,Thompson PLC,Cloud Storage,4255.26,2024-11-17,APAC,2
+358,414,"Wolfe, Sloan and Johnson",Security Module,41391.12,2024-10-15,EMEA,19
+359,416,"Elliott, Hart and Lopez",Consulting Services,9223.2,2025-09-26,North America,9
+360,421,Weaver-Thompson,Software License,17106.32,2026-06-14,APAC,14
+361,339,Hall and Sons,Security Module,42921.12,2024-02-04,North America,22
+362,421,Smith-Hardin,Software License,12350.25,2024-01-19,North America,15
+363,223,Peterson and Sons,Cloud Storage,19155.11,2024-07-01,APAC,13
+364,489,Brown-Hernandez,Training,4576.68,2026-04-12,EMEA,9
+365,231,Schroeder PLC,Cloud Storage,38374.24,2025-09-30,APAC,16
+366,205,Brooks Ltd,Analytics Add-on,17418.56,2026-02-18,APAC,16
+367,316,Rogers LLC,Consulting Services,9556.17,2024-12-24,EMEA,13
+368,437,Oconnor Group,Hardware,13419.78,2024-05-03,APAC,22
+369,225,Banks-Thompson,Analytics Add-on,19960.92,2025-12-18,EMEA,18
+370,193,"Preston, Austin and Kelly",Software License,9993.36,2026-05-27,EMEA,24
+371,369,Gray Ltd,Cloud Storage,6071.36,2025-08-25,LATAM,16
+372,278,Thompson Inc,Software License,12845.16,2025-09-15,LATAM,9
+373,100,"Myers, Gamble and Sanford",Support Plan,10354.37,2026-05-09,APAC,23
+374,412,"Flores, Lamb and Carr",Cloud Storage,6004.74,2024-01-30,APAC,21
+375,316,Zuniga and Sons,Training,17074.32,2025-08-02,APAC,12
+376,33,Young LLC,Support Plan,4858.42,2024-10-27,EMEA,14
+377,248,Underwood Ltd,Security Module,10157.64,2024-06-01,LATAM,12
+378,86,Griffin-Baker,Security Module,20195.24,2025-08-02,EMEA,13
+379,204,Bell Inc,Cloud Storage,42607.11,2024-08-14,LATAM,21
+380,497,Cruz Ltd,Hardware,29010.2,2025-10-14,North America,20
+381,204,Wilkerson Group,Cloud Storage,6700.43,2025-01-15,APAC,11
+382,231,Payne-Garcia,Training,32587.6,2026-03-09,LATAM,20
+383,316,"Curtis, Mcdaniel and Martin",Security Module,35710.8,2025-03-10,LATAM,24
+384,204,Phillips LLC,Consulting Services,12856.92,2024-03-07,EMEA,6
+385,227,Jones and Sons,Hardware,42401.04,2024-08-24,EMEA,24
+386,204,Dennis PLC,Hardware,3930.81,2026-03-15,LATAM,13
+387,425,Morgan PLC,Analytics Add-on,229.18,2026-05-03,North America,2
+388,100,"Johnson, Dunlap and Martin",Hardware,14079.15,2026-03-20,LATAM,9
+389,278,Brown LLC,Training,5248.96,2026-03-17,LATAM,8
+390,497,Ortiz PLC,Consulting Services,1858.15,2024-07-05,North America,5
+391,58,"Fernandez, Guerrero and Evans",Cloud Storage,20333.72,2025-10-16,LATAM,22
+392,402,Armstrong-Larsen,Security Module,42127.2,2024-03-27,EMEA,18
+393,423,Smith-Miller,Security Module,8985.24,2024-05-19,LATAM,6
+394,421,"Greene, Gonzalez and Johnson",Training,33953.64,2026-01-16,APAC,21
+395,412,Rowland-Wells,Hardware,10916.28,2024-06-03,LATAM,18
+396,278,Ruiz-Jacobson,Consulting Services,12718.8,2024-04-14,APAC,12
+397,14,"Stephens, Lopez and Mcclure",Consulting Services,1332.12,2024-08-28,APAC,1
+398,248,Williams-Gonzales,Security Module,21775.84,2024-11-30,LATAM,16
+399,278,Elliott-Hernandez,Training,1926.38,2024-08-26,EMEA,1
+400,14,Miller LLC,Analytics Add-on,17377.74,2025-09-23,LATAM,18
+401,339,Arellano-Lawrence,Analytics Add-on,3600.08,2026-01-02,LATAM,8
+402,224,Cardenas-Barnes,Support Plan,2196.54,2025-05-16,APAC,9
+403,248,Armstrong-Young,Training,39273.57,2025-04-30,LATAM,21
+404,219,Orr-Klein,Training,1490.7,2024-09-27,North America,3
+405,497,"Mcbride, Byrd and Oliver",Training,23451.6,2025-03-30,LATAM,15
+406,219,Thompson-Joyce,Software License,1072.72,2024-04-18,North America,11
+407,205,Martinez Group,Consulting Services,2964.72,2026-05-30,LATAM,4
+408,14,"Graham, Osborn and Burton",Software License,2167.84,2024-03-12,LATAM,8
+409,223,Flores-Acosta,Security Module,11875.6,2026-01-25,APAC,11
+410,402,Hughes Group,Cloud Storage,45746.77,2026-01-01,North America,23
+411,193,Stone-Stark,Analytics Add-on,1405.86,2025-05-15,North America,2
+412,423,"Dean, Mills and Barnes",Training,7918.88,2024-01-12,LATAM,16
+413,14,Knight PLC,Support Plan,9751.08,2025-01-10,LATAM,4
+414,391,Buckley PLC,Software License,14857.36,2025-11-18,EMEA,8
+415,402,Dillon-Beard,Support Plan,46534.56,2025-12-07,LATAM,24
+416,334,Reyes-Washington,Cloud Storage,52909.34,2026-03-06,EMEA,22
+417,497,Jackson Group,Hardware,3680.64,2025-07-05,APAC,24
+418,412,"Becker, Morales and Foster",Cloud Storage,16423.89,2024-05-10,North America,21
+419,223,"Young, Reese and Mccall",Analytics Add-on,2512.48,2026-03-07,APAC,4
+420,14,Morgan LLC,Hardware,11977.56,2026-03-23,LATAM,6
+421,225,Garrison-Cohen,Security Module,2423.65,2024-10-08,EMEA,1
+422,316,Taylor Ltd,Consulting Services,6730.75,2026-05-31,LATAM,25
+423,86,Adams-Butler,Software License,34444.96,2025-02-05,North America,22
+424,300,Alexander Group,Hardware,8969.1,2025-08-07,EMEA,21
+425,414,"Camacho, Nicholson and Robertson",Cloud Storage,6608.08,2025-11-02,LATAM,8
+426,219,Mckinney-Powell,Cloud Storage,1738.66,2024-05-24,EMEA,1
+427,227,"Suarez, Johnson and Lee",Security Module,2477.98,2025-12-08,APAC,2
+428,423,Wright Group,Consulting Services,28766.79,2026-01-24,APAC,23
+429,283,Bush-Hill,Consulting Services,28741.68,2024-02-15,North America,24
+430,421,"Sanders, Leblanc and Maldonado",Training,5754.95,2026-01-16,APAC,5
+431,402,Wheeler-Thompson,Analytics Add-on,1951.0,2024-08-07,EMEA,1
+432,33,"Arnold, Cooper and Monroe",Support Plan,42984.6,2026-02-27,APAC,20
+433,68,"Davis, Johnson and Williams",Analytics Add-on,53230.1,2024-08-22,EMEA,22
+434,421,Vincent Ltd,Consulting Services,27918.0,2026-02-12,APAC,22
+435,283,Adams Group,Hardware,22682.94,2024-07-22,North America,14
+436,421,"Smith, Buck and Holland",Consulting Services,4694.14,2025-04-10,EMEA,22
+437,58,Walker PLC,Support Plan,2186.03,2025-06-28,North America,7
+438,58,Marquez-Fletcher,Analytics Add-on,30823.51,2025-12-30,LATAM,19
+439,421,York-Stevens,Training,35364.4,2024-09-06,North America,20
+440,316,Byrd-Holloway,Hardware,12276.72,2024-07-16,North America,8
+441,223,Smith Ltd,Hardware,26332.74,2024-12-25,LATAM,21
+442,497,Hoffman-Wheeler,Analytics Add-on,1868.54,2026-05-25,APAC,2
+443,62,"Rodriguez, Brown and Mcneil",Software License,14025.0,2024-09-13,North America,20
+444,278,Green-Dawson,Hardware,7092.84,2025-08-03,North America,3
+445,224,Lopez-Holmes,Support Plan,17893.08,2026-03-19,EMEA,18
+446,437,Trujillo PLC,Analytics Add-on,49798.98,2024-08-05,North America,21
+447,497,Becker-Griffith,Security Module,17613.19,2025-01-01,LATAM,19
+448,100,Green-Barnes,Analytics Add-on,11949.18,2025-08-16,APAC,6
+449,204,Aguilar PLC,Security Module,44930.88,2024-12-17,APAC,18
+450,283,Barber-Walker,Cloud Storage,44623.44,2026-01-09,APAC,18
+451,369,Knox-Powers,Cloud Storage,40036.0,2025-04-29,EMEA,25
+452,437,Pittman PLC,Training,10334.16,2025-04-04,APAC,18
+453,391,Ruiz Ltd,Software License,36023.55,2024-06-13,North America,15
+454,248,"Hines, White and Frazier",Consulting Services,1798.8,2024-08-22,APAC,20
+455,14,Walker and Sons,Support Plan,24617.7,2024-10-31,APAC,10
+456,33,Fisher-Eaton,Training,51593.75,2025-11-05,EMEA,25
+457,100,"Carter, York and Ruiz",Consulting Services,2355.82,2024-12-02,EMEA,2
+458,227,"Carpenter, Oliver and Kennedy",Support Plan,26754.96,2026-02-23,EMEA,12
+459,227,Dillon Group,Analytics Add-on,2751.7,2024-06-25,EMEA,10
+460,68,Brown-Dickerson,Security Module,20292.0,2025-04-25,EMEA,24
+461,414,Cooper PLC,Hardware,40755.54,2024-05-04,APAC,23
+462,58,Thomas-Huffman,Analytics Add-on,48730.56,2026-03-19,North America,24
+463,62,Freeman Ltd,Analytics Add-on,21731.25,2024-06-12,LATAM,25
+464,173,Walters-Smith,Software License,15136.5,2026-06-12,LATAM,25
+465,62,Johnston and Sons,Cloud Storage,13347.4,2024-09-04,EMEA,10
+466,283,Anderson Group,Consulting Services,29912.01,2025-03-19,North America,17
+467,339,Patterson-Woods,Hardware,28416.9,2025-07-27,EMEA,15
+468,390,"Gonzalez, Watson and Smith",Consulting Services,19766.0,2024-01-05,EMEA,10
+469,296,"Lee, Rhodes and Sims",Software License,3647.52,2024-10-18,LATAM,3
+470,227,"Wiley, Collins and Garcia",Analytics Add-on,3079.17,2024-08-13,EMEA,3
+471,181,Jackson-Colon,Security Module,22724.48,2025-04-01,LATAM,16
+472,437,Bryant-Meyer,Support Plan,9974.02,2024-09-27,EMEA,7
+473,68,Barron-Cowan,Cloud Storage,17577.81,2025-04-19,North America,9
+474,173,Howard-Lopez,Cloud Storage,23392.16,2024-11-06,APAC,22
+475,219,Smith-Walker,Software License,9834.99,2026-05-08,APAC,11
+476,204,Gross PLC,Security Module,18716.88,2026-06-11,EMEA,12
+477,391,Richardson Ltd,Support Plan,4628.64,2025-04-02,EMEA,2
+478,316,Mcdowell-Scott,Hardware,9532.25,2025-12-18,North America,5
+479,62,Wheeler Inc,Consulting Services,18999.28,2025-04-29,APAC,8
+480,14,"Huff, Williams and Wilson",Hardware,19247.8,2025-08-22,APAC,11
+481,391,Kelley Group,Support Plan,1691.68,2025-02-06,EMEA,16
+482,223,Neal Ltd,Training,23976.0,2025-09-27,LATAM,18
+483,489,Stanley-Bates,Software License,59547.36,2024-01-09,LATAM,24
+484,466,"Haynes, Barnes and Roach",Training,29494.52,2024-09-01,EMEA,22
+485,62,"Wilson, Wilson and Rodriguez",Training,5417.1,2025-04-08,North America,10
+486,402,Strickland PLC,Hardware,49679.28,2024-06-28,LATAM,21
+487,231,Warner-Phillips,Cloud Storage,47027.2,2026-05-31,North America,22
+488,33,Lozano-Watts,Analytics Add-on,21751.6,2024-02-05,EMEA,10
+489,334,Smith Ltd,Hardware,41525.9,2025-03-11,APAC,17
+490,414,Conley Ltd,Consulting Services,27046.4,2024-03-21,EMEA,20
+491,416,Chan Inc,Software License,21355.2,2025-03-23,North America,15
+492,225,Conway Ltd,Security Module,13550.19,2025-10-17,LATAM,17
+493,204,Baker-Williams,Cloud Storage,899.61,2024-07-28,APAC,1
+494,497,Phelps LLC,Training,6287.0,2026-01-06,North America,10
+495,497,Simmons-Wilson,Software License,19824.84,2025-12-27,APAC,9
+496,224,Smith and Sons,Analytics Add-on,4436.9,2026-02-10,EMEA,5
+497,86,Murphy Group,Support Plan,23673.84,2025-08-23,LATAM,24
+498,225,Johns-Davis,Training,8060.56,2026-05-15,APAC,19
+499,391,Wilson Group,Consulting Services,6711.12,2026-01-08,EMEA,18
+500,181,Houston-Vaughn,Consulting Services,17369.0,2026-05-21,LATAM,10
+501,193,Banks-Robles,Consulting Services,49054.32,2025-03-09,APAC,21
+502,68,"Barber, Jarvis and Richard",Hardware,24403.68,2024-04-12,EMEA,18
+503,283,"Webb, Carroll and Kim",Cloud Storage,9156.7,2024-04-03,LATAM,5
+504,369,Carr-Huffman,Training,11353.6,2025-07-07,EMEA,10
+505,219,"Mcpherson, Anderson and Knapp",Software License,1489.16,2026-03-08,APAC,4
+506,483,Alexander-Brown,Support Plan,29455.51,2024-04-12,EMEA,19
+507,33,Bush Ltd,Security Module,2936.52,2025-08-16,EMEA,12
+508,416,"Ray, Cunningham and Levine",Cloud Storage,23969.4,2025-04-20,EMEA,20
+509,334,Stone-Watts,Consulting Services,19374.72,2025-08-29,EMEA,16
+510,224,Stanley-Wright,Software License,2102.08,2025-07-14,APAC,2
+511,369,"Davidson, Hernandez and Serrano",Support Plan,14950.4,2024-11-09,EMEA,8
+512,68,"Brown, Schneider and Moore",Security Module,13928.4,2026-03-19,LATAM,6
+513,283,Booth-Jones,Analytics Add-on,33368.85,2026-02-08,LATAM,15
+514,58,Rivera LLC,Analytics Add-on,37031.2,2025-03-21,APAC,20
+515,339,Pierce Group,Software License,47017.8,2024-02-15,North America,20
+516,391,Miller Group,Software License,31142.55,2024-12-31,EMEA,15
+517,421,Miller-Jimenez,Software License,18346.5,2025-12-26,LATAM,18
+518,421,Mcgee-Smith,Software License,39877.25,2024-10-13,EMEA,25
+519,248,Hawkins Inc,Training,15378.0,2024-12-31,APAC,15
+520,402,"Richmond, Walsh and Wu",Software License,6510.18,2026-01-18,EMEA,6
+521,402,"Powers, Clements and Cox",Hardware,24289.86,2025-05-24,EMEA,21
+522,466,Richard LLC,Analytics Add-on,31940.1,2024-02-19,LATAM,23
+523,283,"Greene, Moran and Cox",Security Module,1665.45,2025-05-22,EMEA,15
+524,402,Malone and Sons,Consulting Services,1988.1,2025-02-13,North America,3
+525,86,Gallegos-Brandt,Cloud Storage,7121.04,2024-01-02,North America,4
+526,421,"Brooks, Rodriguez and Prince",Consulting Services,22793.23,2024-09-21,LATAM,23
+527,425,"Newton, Ortiz and King",Consulting Services,2048.41,2025-03-22,APAC,13
+528,437,Conrad Group,Consulting Services,47598.1,2024-06-26,EMEA,22
+529,205,Love Inc,Analytics Add-on,44863.0,2024-07-14,APAC,25
+530,278,House Ltd,Security Module,46395.36,2025-11-16,APAC,24
+531,497,Ellis-Lawrence,Consulting Services,2028.06,2025-06-17,EMEA,6
+532,14,Smith-Fitzgerald,Software License,38504.4,2025-04-01,LATAM,20
+533,414,Roberson-Webb,Software License,22105.28,2025-05-16,LATAM,16
+534,225,Holt and Sons,Security Module,10448.97,2025-04-05,LATAM,7
+535,369,Garcia Ltd,Software License,3668.1,2025-10-23,EMEA,15
+536,425,Gordon-Cruz,Support Plan,14115.87,2025-06-28,North America,9
+537,205,"Farmer, Hill and Stuart",Cloud Storage,924.55,2026-06-06,North America,5
+538,193,Ballard-Taylor,Training,3368.28,2026-05-29,APAC,2
+539,86,"Hunt, Cameron and Kelley",Consulting Services,633.54,2025-06-29,EMEA,2
+540,248,"Walls, Chen and Harris",Consulting Services,33385.4,2024-10-11,LATAM,20
+541,466,Parks-Morse,Hardware,27985.56,2025-07-19,APAC,12
+542,283,"Santos, Mullen and Gordon",Hardware,26987.4,2024-04-30,LATAM,12
+543,425,Page-Hodges,Consulting Services,2302.32,2025-09-21,North America,3
+544,231,"Duncan, Contreras and Butler",Support Plan,14754.08,2025-05-24,EMEA,11
+545,489,"Mitchell, Boone and Stokes",Hardware,635.58,2025-11-08,LATAM,2
+546,483,James Inc,Cloud Storage,17333.03,2025-04-18,APAC,23
+547,421,Adams and Sons,Cloud Storage,47268.39,2025-08-30,EMEA,19
+548,489,"King, Franco and Vaughn",Security Module,24057.23,2026-06-10,LATAM,19
+549,205,"Johnson, Cervantes and Garcia",Training,12403.4,2024-09-24,EMEA,20
+550,14,"Hoffman, Walker and Holland",Hardware,435.08,2026-02-25,EMEA,4
+551,489,"Mueller, Lindsey and Roberts",Cloud Storage,14901.6,2024-12-18,APAC,14
+552,425,Hughes-Frye,Support Plan,11974.83,2025-08-25,APAC,21
+553,227,Church-Brown,Cloud Storage,2412.12,2026-06-03,North America,3
+554,173,Oliver Group,Analytics Add-on,19063.88,2025-11-04,North America,22
+555,205,"Bush, Holland and Fischer",Cloud Storage,6018.32,2026-01-21,LATAM,7
+556,412,"Gonzalez, Hardy and Lee",Security Module,3263.7,2025-05-10,EMEA,2
+557,497,"Jones, Rivers and Moss",Cloud Storage,33533.1,2025-02-10,LATAM,15
+558,369,Patterson PLC,Training,4494.0,2024-04-18,APAC,24
+559,425,Silva LLC,Cloud Storage,1725.48,2024-08-27,APAC,18
+560,68,Mckinney-Moore,Software License,3685.65,2024-01-06,APAC,5
+561,334,Carlson-Ayala,Consulting Services,28538.37,2024-05-19,LATAM,21
+562,205,"Turner, Tyler and Pierce",Training,6725.4,2025-07-20,APAC,20
+563,58,"Stewart, Robinson and White",Security Module,9575.82,2024-03-07,EMEA,9
+564,316,"Moore, Daniels and Powell",Training,31232.55,2024-03-02,EMEA,15
+565,421,Alvarado LLC,Cloud Storage,4787.8,2024-11-12,North America,10
+566,219,Clements PLC,Software License,3411.75,2024-11-22,LATAM,3
+567,416,"Colon, Zavala and Smith",Security Module,2580.1,2025-04-25,APAC,5
+568,283,Allen-May,Hardware,9676.15,2025-08-29,EMEA,5
+569,223,Haley Ltd,Analytics Add-on,3349.2,2026-04-12,North America,24
+570,14,Moon-Landry,Hardware,23342.3,2026-03-13,APAC,10
+571,402,"Ramsey, Johnson and Black",Training,605.2,2024-12-15,North America,2
+572,437,"Lang, Griffin and Williams",Support Plan,20368.75,2025-11-29,APAC,25
+573,219,Flores Inc,Cloud Storage,5264.63,2026-03-24,LATAM,7
+574,173,Bonilla PLC,Training,3742.56,2026-05-09,North America,9
+575,14,"Jones, Santiago and Ayala",Hardware,28421.6,2025-04-28,EMEA,20
+576,423,Houston-Harris,Training,16751.4,2026-02-22,EMEA,12
+577,248,"Rowe, Lucas and Case",Hardware,12346.58,2026-01-20,APAC,19
+578,489,Johnson Ltd,Software License,15118.51,2025-11-07,EMEA,11
+579,33,Jones and Sons,Software License,36209.12,2024-10-27,North America,16
+580,334,"Jones, Underwood and Bartlett",Analytics Add-on,521.98,2025-12-20,EMEA,2
+581,483,Mccoy-Hamilton,Security Module,30251.8,2025-01-04,APAC,19
+582,278,"Wilson, Smith and Cortez",Hardware,22580.03,2024-01-16,LATAM,11
+583,437,"Richards, Haynes and Jones",Security Module,1388.2,2024-02-27,North America,5
+584,402,Roberts Ltd,Security Module,17269.7,2026-04-20,LATAM,10
+585,224,Campbell Group,Training,3216.96,2024-09-30,APAC,8
+586,339,"Johnson, Moore and Robinson",Cloud Storage,10584.36,2024-12-11,APAC,6
+587,402,"Phillips, Walters and Evans",Security Module,1986.4,2025-11-07,North America,16
+588,300,"Wong, Bernard and Smith",Consulting Services,18880.64,2026-03-14,APAC,16
+589,300,Martinez Inc,Hardware,29159.2,2026-03-03,LATAM,20
+590,100,Medina-Arroyo,Hardware,15538.27,2025-06-02,APAC,11
+591,423,"Figueroa, Swanson and Lewis",Analytics Add-on,15480.0,2024-10-03,EMEA,15
+592,489,"Thomas, White and Jensen",Security Module,11139.84,2026-03-31,LATAM,8
+593,68,White PLC,Analytics Add-on,6161.98,2024-08-16,LATAM,11
+594,437,"Murray, Dunn and Roberts",Support Plan,15224.99,2026-02-11,EMEA,11
+595,68,Gonzalez PLC,Security Module,55934.64,2024-03-02,North America,24
+596,466,Howard-Lambert,Hardware,23682.6,2025-03-17,LATAM,20
+597,205,Harvey-Mccullough,Hardware,23919.1,2024-07-31,North America,10
+598,483,Murphy-Hopkins,Cloud Storage,51466.75,2024-10-14,LATAM,25
+599,62,Cunningham LLC,Consulting Services,1749.45,2025-09-20,North America,3
+600,193,Jackson-Edwards,Training,9142.76,2026-01-01,LATAM,22
+601,489,"Singh, Graham and Larsen",Support Plan,21765.26,2025-12-12,APAC,19
+602,278,"Rivera, Castillo and Griffin",Training,37926.85,2024-05-01,LATAM,19
+603,300,Arnold-Thompson,Analytics Add-on,4433.04,2025-12-02,EMEA,3
+604,248,Trevino-Taylor,Software License,1909.2,2025-07-03,North America,2
+605,425,Gross-Sims,Training,3825.12,2025-05-02,North America,12
+606,225,Atkinson Ltd,Analytics Add-on,24786.16,2025-10-21,APAC,14
+607,334,"Riley, Hammond and Lewis",Support Plan,12802.79,2024-01-29,EMEA,13
+608,412,Stephens-Lutz,Analytics Add-on,2555.8,2024-02-03,APAC,5
+609,369,Diaz and Sons,Consulting Services,3783.75,2025-03-03,EMEA,5
+610,14,"Quinn, Carter and Marshall",Consulting Services,4915.65,2026-03-18,LATAM,3
+611,390,Cox-Smith,Analytics Add-on,1287.15,2025-04-07,LATAM,5
+612,483,"Sutton, Todd and Taylor",Security Module,22077.44,2024-08-04,LATAM,14
+613,425,"Fry, Hopkins and Faulkner",Support Plan,14888.25,2024-05-24,EMEA,15
+614,390,Crosby-Williams,Security Module,1364.0,2025-10-28,EMEA,20
+615,416,Brown LLC,Cloud Storage,9508.95,2025-11-20,North America,9
+616,58,"Clark, Velez and Ward",Cloud Storage,23446.19,2024-07-31,North America,19
+617,466,Keith-Williams,Hardware,38500.16,2025-03-01,EMEA,16
+618,421,Padilla PLC,Security Module,48955.75,2025-08-10,North America,25
+619,421,Davenport-Baker,Security Module,5333.8,2025-07-28,North America,20
+620,497,Bennett Group,Training,36096.12,2025-05-08,North America,18
+621,296,"Villanueva, Miller and King",Security Module,35233.02,2024-11-26,LATAM,18
+622,416,Black LLC,Cloud Storage,23299.36,2026-05-31,LATAM,16
+623,300,Tucker-Olson,Software License,7585.6,2026-01-10,APAC,10
+624,437,"Macias, Gonzales and Hall",Security Module,1804.23,2025-07-01,EMEA,9
+625,437,Lewis-Lopez,Training,3315.96,2025-04-11,North America,2
+626,248,"Montoya, Guerrero and Perry",Hardware,4034.4,2024-11-24,APAC,16
+627,227,Olson Group,Training,7793.5,2024-10-26,APAC,5
+628,14,"Martin, Whitaker and Johnson",Consulting Services,7759.2,2025-03-09,EMEA,24
+629,391,"Vargas, Taylor and Hunt",Training,24350.52,2024-02-09,EMEA,12
+630,414,Brown LLC,Software License,12050.76,2026-03-18,APAC,6
+631,86,"Mullen, Greene and Elliott",Consulting Services,7545.4,2026-04-15,LATAM,5
+632,369,"Luna, Nicholson and Valentine",Security Module,24719.0,2024-01-17,EMEA,25
+633,223,"Haney, Dillon and Jackson",Cloud Storage,35134.42,2024-07-15,North America,19
+634,227,"Thomas, Aguilar and Saunders",Software License,51446.25,2026-01-22,EMEA,25
+635,402,"Baker, Ramsey and Cooper",Security Module,15818.01,2025-07-18,EMEA,13
+636,334,"Jones, Gray and Anderson",Security Module,39132.28,2025-02-14,APAC,22
+637,193,"Heath, Gordon and Barnes",Software License,37097.06,2024-01-16,APAC,17
+638,391,Thompson PLC,Software License,22260.03,2024-05-15,North America,13
+639,423,"Gordon, Wilson and Olson",Analytics Add-on,19254.48,2025-06-27,APAC,21
+640,296,"Ryan, Smith and Pace",Hardware,6339.33,2024-04-28,APAC,9
+641,466,Boyd-Wood,Support Plan,15336.36,2025-09-06,EMEA,13
+642,421,"Patterson, Mays and Olson",Consulting Services,18814.51,2024-02-09,APAC,11
+643,425,Chapman-Figueroa,Hardware,1698.36,2025-11-27,North America,1
+644,369,"Johnston, Coleman and Scott",Security Module,5347.6,2025-11-20,APAC,4
+645,224,Campbell PLC,Support Plan,17857.92,2025-11-24,North America,24
+646,33,Smith Ltd,Support Plan,5505.2,2025-01-05,North America,20
+647,173,"Mills, Meyer and Brooks",Consulting Services,6444.84,2025-12-16,LATAM,3
+648,437,Ortiz-Rodriguez,Consulting Services,13471.2,2024-07-05,APAC,6
+649,248,"King, Wyatt and Henderson",Hardware,25022.55,2025-01-21,LATAM,15
+650,231,Braun-Sanders,Cloud Storage,27402.75,2024-11-27,APAC,25
+651,204,"Bowers, Olson and Wood",Software License,5782.25,2024-07-03,LATAM,25
+652,334,Hinton-Lane,Training,27391.1,2025-05-17,APAC,11
+653,205,Fitzgerald-Wyatt,Support Plan,3300.45,2025-12-02,LATAM,15
+654,205,"Hall, Logan and Avery",Consulting Services,26366.34,2025-08-20,LATAM,21
+655,223,"Morales, Morgan and Pierce",Security Module,32523.6,2024-03-31,APAC,20
+656,100,"Williams, Price and Fields",Training,457.3,2025-09-23,LATAM,2
+657,33,Ruiz PLC,Software License,6635.04,2025-12-29,North America,16
+658,334,Baker LLC,Cloud Storage,3792.96,2025-01-29,LATAM,9
+659,437,Ramsey Group,Security Module,1312.69,2024-03-13,LATAM,1
+660,390,"Mitchell, Stuart and Brown",Hardware,27532.96,2025-07-10,EMEA,13
+661,14,Bowman Group,Security Module,31039.84,2025-12-01,North America,13
+662,437,"Galvan, Holmes and Lee",Cloud Storage,42135.3,2024-01-10,APAC,18
+663,278,"Black, Hall and Jackson",Hardware,2407.99,2025-12-11,APAC,13
+664,423,Pena and Sons,Security Module,2718.32,2024-02-02,APAC,11
+665,219,Chan-Gomez,Analytics Add-on,8450.76,2024-03-19,EMEA,6
+666,278,"Gonzalez, Smith and Padilla",Hardware,23132.48,2024-12-23,APAC,23
+667,414,"Mitchell, Gallegos and Herman",Security Module,6656.31,2026-04-12,EMEA,3
+668,181,Perez-Mccarty,Support Plan,1046.16,2024-11-11,LATAM,2
+669,334,Andrews-Green,Training,5976.63,2025-02-16,LATAM,3
+670,423,Hansen PLC,Software License,36271.65,2025-01-03,North America,15
+671,296,Pratt LLC,Software License,1754.82,2024-09-23,LATAM,2
+672,173,"Wright, Ramos and Bennett",Security Module,14191.8,2026-03-04,EMEA,7
+673,466,Todd Group,Software License,18526.4,2025-03-14,EMEA,8
+674,414,"Atkins, Olson and Scott",Software License,2030.7,2025-09-09,EMEA,21
+675,181,Rhodes and Sons,Software License,472.01,2024-12-12,APAC,1
+676,100,Moses-Black,Hardware,23212.5,2025-12-25,North America,15
+677,173,Wright-Davis,Support Plan,24123.04,2024-01-09,North America,16
+678,219,Jones-Velazquez,Analytics Add-on,12270.86,2025-09-02,APAC,14
+679,173,Robinson-Berry,Consulting Services,32144.64,2025-03-07,APAC,22
+680,223,"Vega, Browning and Porter",Consulting Services,4042.25,2024-06-14,APAC,25
+681,68,"Allen, Baker and Perez",Analytics Add-on,2884.16,2024-06-29,EMEA,4
+682,316,"Kelly, Maxwell and Wilson",Support Plan,8176.86,2026-01-26,North America,18
+683,181,"Vasquez, Smith and Vincent",Analytics Add-on,7952.32,2024-03-12,EMEA,4
+684,33,Watson-Stewart,Software License,3964.32,2026-05-17,EMEA,16
+685,86,"Melton, Henry and Joyce",Training,37876.4,2026-03-24,LATAM,23
+686,412,Sanders-Christensen,Consulting Services,8300.47,2026-04-09,APAC,23
+687,421,"Lloyd, Mendoza and Fernandez",Consulting Services,15892.2,2024-04-26,North America,15
+688,483,Dalton-Parsons,Hardware,10842.84,2025-03-31,APAC,6
+689,300,Wolfe Group,Support Plan,856.8,2025-02-18,EMEA,14
+690,173,Smith and Sons,Cloud Storage,41533.38,2024-10-12,EMEA,17
+691,402,Nguyen PLC,Support Plan,39621.0,2024-12-09,APAC,25
+692,62,Dunn and Sons,Consulting Services,2282.42,2026-02-19,LATAM,7
+693,414,"Cooper, White and Coleman",Software License,2648.46,2024-09-01,North America,6
+694,316,Diaz-Morales,Training,5634.9,2025-01-14,APAC,10
+695,489,"Anderson, Johnston and Perez",Hardware,29005.25,2025-02-12,North America,25
+696,423,Brock-Peters,Software License,2623.26,2024-03-31,LATAM,6
+697,416,Thomas Ltd,Support Plan,894.44,2026-02-14,LATAM,4
+698,466,Thompson Group,Support Plan,16123.97,2024-05-15,APAC,19
+699,224,"Holmes, Le and Floyd",Support Plan,7995.75,2024-05-01,North America,25
+700,225,"Garrison, Williams and Garcia",Support Plan,25460.64,2024-09-28,LATAM,24
+701,224,Cervantes Group,Security Module,3611.79,2024-05-27,North America,3
+702,390,Cole LLC,Security Module,2898.0,2026-01-30,EMEA,5
+703,334,Castro-Frederick,Support Plan,4610.28,2024-08-23,APAC,12
+704,231,Jenkins LLC,Software License,6110.51,2024-08-21,North America,7
+705,231,"Gonzalez, Johnston and Banks",Security Module,1611.1,2026-02-24,LATAM,5
+706,369,Kelly-Nunez,Support Plan,11476.98,2024-06-07,APAC,6
+707,483,"Griffin, Miller and Austin",Consulting Services,11906.34,2025-03-17,EMEA,6
+708,86,Oneill Ltd,Security Module,30094.26,2025-02-24,EMEA,14
+709,466,Fisher-Salazar,Training,33609.92,2026-01-01,North America,16
+710,390,Miller LLC,Support Plan,52508.88,2025-01-01,APAC,24
+711,390,Delgado-Page,Consulting Services,11303.1,2024-07-25,North America,19
+712,369,Nelson-Wallace,Security Module,296.28,2025-07-02,North America,2
+713,390,Adkins-Meyer,Hardware,17273.36,2026-02-20,LATAM,17
+714,414,White Inc,Software License,2028.56,2025-02-11,LATAM,8
+715,223,Stanley Ltd,Support Plan,4640.45,2024-04-23,North America,5
+716,33,Clark Group,Consulting Services,27026.24,2025-09-26,LATAM,16
+717,437,Zuniga Group,Security Module,35519.28,2024-04-03,LATAM,24
+718,181,Wise PLC,Cloud Storage,23991.99,2025-05-11,LATAM,23
+719,497,Garcia PLC,Hardware,2157.94,2025-11-24,LATAM,1
+720,296,"Huynh, Price and Perez",Analytics Add-on,2212.55,2024-05-20,APAC,17
+721,489,Sims-Anderson,Support Plan,26267.58,2025-10-30,North America,18
+722,489,Johnson LLC,Software License,20378.71,2026-01-29,APAC,11
+723,62,Lin-Mcdonald,Security Module,3952.96,2026-02-18,North America,4
+724,316,Dunn-Taylor,Hardware,5752.92,2026-02-28,EMEA,12
+725,181,"Thompson, Harper and Welch",Hardware,6981.15,2026-05-09,LATAM,11
+726,466,"Graham, Bowman and Ferguson",Support Plan,12972.0,2025-07-30,APAC,23
+727,300,Fernandez-Ballard,Analytics Add-on,11553.66,2026-04-03,APAC,9
+728,62,Gutierrez-Moore,Security Module,2890.17,2025-02-04,LATAM,3
+729,416,"Ochoa, Charles and Cooper",Security Module,35401.14,2024-01-10,APAC,17
+730,391,Watts Group,Hardware,19039.2,2025-03-01,EMEA,20
+731,402,Evans-Cannon,Consulting Services,739.26,2026-05-07,APAC,3
+732,68,"Hall, Smith and Brooks",Hardware,1814.72,2025-12-23,EMEA,4
+733,414,"Kim, Wright and Espinoza",Software License,10968.65,2025-01-08,APAC,5
+734,369,Walker-Miller,Consulting Services,30283.44,2025-08-08,LATAM,22
+735,300,"Duran, Kent and Aguirre",Software License,15924.44,2025-07-20,APAC,14
+736,219,Wong-Patel,Support Plan,311.97,2025-09-12,APAC,3
+737,369,Castaneda and Sons,Cloud Storage,16906.96,2024-08-31,LATAM,19
+738,466,Walsh PLC,Security Module,38661.04,2024-05-03,LATAM,22
+739,278,"Dean, Lopez and Smith",Training,7092.51,2025-02-14,EMEA,19
+740,227,"Johnson, Compton and Campbell",Training,9891.2,2024-02-14,North America,8
+741,193,Acosta-Hall,Consulting Services,8960.88,2024-04-23,EMEA,12
+742,423,Robinson-Fisher,Consulting Services,4965.9,2024-05-16,EMEA,10
+743,204,Bolton-Ford,Cloud Storage,2691.6,2025-12-12,EMEA,8
+744,391,Miller-Christensen,Support Plan,8601.3,2025-12-18,North America,9
+745,283,Rowe-Jones,Security Module,4949.52,2024-05-12,EMEA,12
+746,423,Huang LLC,Software License,3476.5,2025-03-01,LATAM,10
+747,414,Martinez Ltd,Security Module,10154.75,2026-01-10,APAC,25
+748,193,Wright-Vang,Cloud Storage,2426.87,2024-08-13,APAC,1
+749,412,"Wise, Boyd and Hendrix",Consulting Services,24255.3,2024-06-29,LATAM,10
+750,296,"Ali, Mayer and Moore",Security Module,7478.91,2025-03-04,North America,23
+751,181,"Pineda, Meyer and King",Training,30796.7,2025-10-21,North America,22
+752,339,Ward Inc,Security Module,42203.0,2025-08-01,APAC,20
+753,86,Mcpherson and Sons,Support Plan,2033.13,2026-02-21,EMEA,11
+754,231,Smith-Bauer,Security Module,736.68,2025-07-27,North America,7
+755,416,Mccormick-Smith,Cloud Storage,6843.2,2025-06-13,North America,13
+756,316,"Alvarez, Carlson and Watson",Analytics Add-on,5362.11,2024-02-08,APAC,13
+757,334,Porter Ltd,Cloud Storage,958.44,2024-03-22,APAC,12
+758,278,"Brown, Kelly and Moore",Hardware,32880.6,2025-07-14,EMEA,15
+759,391,Martinez and Sons,Security Module,59564.64,2025-04-30,APAC,24
+760,204,"Kramer, Sherman and Trujillo",Analytics Add-on,58257.12,2024-10-13,LATAM,24
+761,181,Smith Group,Consulting Services,28783.86,2025-02-01,EMEA,19
+762,278,King Inc,Cloud Storage,39544.64,2024-11-20,North America,16
+763,466,Hansen-Daniels,Software License,24266.0,2025-03-15,LATAM,25
+764,497,"Lopez, Bailey and Oconnor",Security Module,9590.04,2025-03-20,EMEA,9
+765,219,"Rocha, Spencer and Jones",Training,12534.6,2024-09-06,LATAM,6
+766,58,Weiss-Weaver,Training,20947.3,2024-05-20,LATAM,10
+767,425,"Hunter, Gross and Andrade",Software License,28451.04,2025-02-15,North America,24
+768,193,Parsons-Allen,Security Module,7068.78,2025-07-15,North America,9
+769,248,"Coffey, Fuentes and Lee",Support Plan,6852.44,2025-10-15,North America,14
+770,173,"Moore, Campbell and Ortiz",Hardware,18229.5,2025-09-11,APAC,25
+771,466,Mills Inc,Training,22970.56,2024-10-18,LATAM,16
+772,173,White Inc,Software License,15668.28,2024-02-09,APAC,12
+773,204,Lee-Johnson,Cloud Storage,3673.65,2024-07-02,LATAM,19
+774,181,Barrett-Fox,Training,5401.32,2025-08-04,APAC,12
+775,369,Williams-Walker,Cloud Storage,47977.86,2025-09-27,North America,21
+776,248,Conrad and Sons,Hardware,13475.5,2025-10-12,EMEA,10
+777,497,Mcdonald Ltd,Consulting Services,11540.94,2025-08-17,APAC,6
+778,283,"Paul, Zamora and Short",Training,44213.4,2024-02-24,APAC,22
+779,100,Colon LLC,Consulting Services,26479.98,2025-12-20,North America,18
+780,181,"Jones, Torres and Blackburn",Security Module,12570.99,2025-04-24,LATAM,17
+781,296,Garcia and Sons,Consulting Services,1805.52,2026-05-20,EMEA,6
+782,219,Lee Ltd,Hardware,27952.2,2025-04-26,LATAM,18
+783,402,"Meza, Hansen and Grant",Consulting Services,1006.77,2024-08-13,North America,3
+784,412,"Ray, Craig and Park",Cloud Storage,9760.2,2025-11-06,EMEA,12
+785,391,Jackson and Sons,Cloud Storage,26633.0,2025-01-21,EMEA,20
+786,278,"Morgan, Moore and Murillo",Hardware,1873.93,2025-05-13,EMEA,1
+787,181,Orr-Pierce,Support Plan,9171.94,2025-02-05,APAC,23
+788,181,Gutierrez-Schultz,Hardware,2583.21,2026-06-22,LATAM,7
+789,173,Franklin-Hart,Security Module,288.24,2026-01-18,LATAM,3
+790,58,"Howe, King and Nixon",Software License,2199.05,2024-07-12,LATAM,7
+791,173,Smith-Johnson,Training,1404.36,2025-02-09,North America,9
+792,100,Holmes LLC,Support Plan,9216.96,2024-09-14,EMEA,4
+793,205,Lewis LLC,Hardware,20047.72,2024-01-06,EMEA,22
+794,231,"Short, Ellison and Dixon",Consulting Services,17141.8,2024-01-20,EMEA,19
+795,416,"Moore, Johnson and Kelly",Software License,4131.17,2025-06-01,EMEA,19
+796,219,Preston-Wright,Software License,4708.4,2024-05-05,North America,10
+797,223,Davis-Ross,Security Module,36306.56,2024-08-20,APAC,17
+798,466,"Jones, Nguyen and Olson",Hardware,6763.08,2026-04-11,EMEA,6
+799,300,"Warner, Weiss and Davis",Support Plan,14157.39,2025-03-18,LATAM,13
+800,173,Cross PLC,Hardware,61557.5,2025-08-04,LATAM,25
+801,173,Weeks LLC,Cloud Storage,6510.83,2024-12-11,APAC,17
+802,425,Butler-Parrish,Cloud Storage,3587.76,2024-11-11,LATAM,24
+803,173,Adkins PLC,Training,9683.05,2026-02-27,LATAM,13
+804,224,"Waters, Reyes and Torres",Analytics Add-on,18861.12,2026-04-21,EMEA,18
+805,68,"Cunningham, Murphy and Wolfe",Cloud Storage,37612.0,2024-02-07,EMEA,16
+806,14,"Dennis, Long and Griffin",Hardware,27599.88,2024-05-18,LATAM,22
+807,391,"Davis, Reynolds and Hartman",Hardware,28278.48,2025-06-23,North America,17
+808,193,Miller-Duncan,Hardware,13409.89,2024-05-14,EMEA,13
+809,68,Baker-Ross,Cloud Storage,29271.12,2024-02-14,EMEA,12
+810,483,"Anderson, Taylor and Hansen",Analytics Add-on,4560.01,2025-01-28,LATAM,13
+811,231,"Duncan, Hoffman and Shea",Training,44951.5,2025-03-18,LATAM,25
+812,300,Jones Group,Analytics Add-on,26933.76,2025-04-19,LATAM,16
+813,416,"Davis, Powers and Henderson",Security Module,3699.63,2024-10-20,North America,9
+814,173,Cooper-Rios,Support Plan,11240.01,2024-11-11,EMEA,9
+815,33,Huerta PLC,Hardware,7430.44,2025-11-28,LATAM,4
+816,33,Hanson-Alexander,Cloud Storage,5924.7,2026-01-14,EMEA,6
+817,278,Gonzalez LLC,Hardware,31538.4,2026-04-17,LATAM,20
+818,402,"Farrell, Rodriguez and Brown",Security Module,5384.61,2024-05-21,LATAM,7
+819,416,Melton LLC,Software License,12410.73,2026-05-09,North America,9
+820,390,"Brock, Torres and Ruiz",Cloud Storage,3959.56,2024-01-13,LATAM,4
+821,391,"Medina, Harris and Mills",Consulting Services,2072.25,2024-10-27,APAC,15
+822,204,Dean-Gay,Training,17682.72,2024-08-22,LATAM,16
+823,414,"Smith, Aguilar and Alvarado",Security Module,7949.75,2025-09-21,LATAM,25
+824,412,Brown and Sons,Software License,38576.88,2024-02-09,LATAM,18
+825,227,"Nelson, Marshall and Landry",Analytics Add-on,23968.96,2025-12-16,APAC,16
+826,248,"Nelson, Christian and Keller",Software License,2205.39,2024-03-01,EMEA,11
+827,316,Carter Ltd,Software License,24400.92,2026-02-22,APAC,12
+828,334,Romero-Mckinney,Cloud Storage,4395.84,2024-12-16,LATAM,4
+829,300,Delacruz-Schmidt,Support Plan,3340.08,2026-03-29,EMEA,2
+830,278,"Rasmussen, Castro and Marquez",Hardware,4904.09,2024-06-17,APAC,19
+831,173,"Torres, Burns and Garner",Cloud Storage,5125.56,2024-02-06,North America,11
+832,402,"Bell, Garrett and Young",Analytics Add-on,47635.5,2024-01-17,APAC,22
+833,33,"Hill, Brown and Scott",Software License,27617.48,2026-06-05,APAC,23
+834,334,Raymond LLC,Hardware,19118.56,2024-12-16,LATAM,19
+835,100,Prince-Sandoval,Cloud Storage,39192.46,2024-07-23,LATAM,23
+836,416,Meyer-Gregory,Consulting Services,42127.5,2024-03-20,APAC,25
+837,316,"Perez, Allen and Hernandez",Hardware,7620.34,2026-03-01,EMEA,14
+838,248,"Murphy, Daniels and Clark",Analytics Add-on,1498.05,2026-05-29,EMEA,9
+839,489,"Sutton, Harris and Taylor",Hardware,57527.04,2024-05-05,APAC,24
+840,231,"Browning, Jordan and Stout",Security Module,4313.25,2025-09-15,LATAM,3
+841,223,"Fitzpatrick, Stark and Stewart",Training,23992.2,2025-11-28,APAC,12
+842,390,"Wilson, Stewart and Hobbs",Support Plan,30203.14,2025-05-19,LATAM,22
+843,339,Beard-Gutierrez,Security Module,14230.44,2025-10-20,EMEA,9
+844,33,Reese-Underwood,Consulting Services,37236.36,2025-01-07,LATAM,21
+845,223,"Hill, Maxwell and Rodriguez",Security Module,52958.18,2025-07-30,APAC,22
+846,497,"Jensen, Obrien and Salazar",Analytics Add-on,36574.02,2024-06-16,North America,18
+847,421,Mcdaniel LLC,Consulting Services,6597.29,2025-06-24,EMEA,7
+848,193,Anderson-Mathis,Training,41496.0,2024-03-13,LATAM,24
+849,369,"Brooks, Christian and Henry",Hardware,23732.06,2025-02-28,EMEA,11
+850,369,Perez Group,Consulting Services,18612.81,2024-05-04,APAC,9
+851,483,Schaefer Group,Hardware,8354.96,2025-11-23,EMEA,8
+852,219,"Mcneil, Todd and Jones",Training,651.69,2024-07-20,LATAM,1
+853,414,Camacho-Burns,Analytics Add-on,44616.06,2026-04-19,North America,18
+854,219,Clay-Patterson,Software License,4308.84,2024-10-21,APAC,6
+855,231,"Moss, James and Edwards",Software License,30783.06,2025-12-04,LATAM,22
+856,33,"Armstrong, Herrera and Davidson",Hardware,4311.96,2025-07-08,APAC,2
+857,483,Meyer Group,Analytics Add-on,21745.7,2025-09-29,APAC,10
+858,86,Rich and Sons,Consulting Services,30689.75,2025-02-17,EMEA,13
+859,173,Terrell-Williams,Hardware,35140.12,2025-04-14,APAC,19
+860,414,"Estes, Lee and Gonzales",Hardware,1899.87,2024-12-16,APAC,3
+861,296,Murray-Henderson,Support Plan,35268.37,2026-03-12,LATAM,19
+862,223,Vaughn and Sons,Support Plan,1558.45,2025-07-09,APAC,5
+863,391,"Hayes, Sharp and Wilson",Software License,9422.7,2025-02-24,LATAM,14
+864,423,"Payne, Long and Morris",Hardware,21168.72,2025-12-06,APAC,12
+865,423,Garza-Marquez,Support Plan,16987.46,2024-01-23,APAC,14
+866,193,Davis-Nguyen,Cloud Storage,14571.48,2024-07-01,APAC,12
+867,33,"Hogan, Higgins and Martinez",Software License,50792.07,2025-08-10,North America,21
+868,225,Walters-Miller,Training,12637.62,2024-04-13,APAC,9
+869,173,"Moody, Hunt and Herring",Security Module,39132.54,2025-10-02,LATAM,18
+870,14,Williams-Jackson,Training,30191.07,2024-12-09,APAC,13
+871,86,"Huffman, Martin and Thomas",Support Plan,15672.0,2024-10-30,EMEA,25
+872,391,Barnes LLC,Analytics Add-on,17369.1,2025-11-27,North America,21
+873,231,Roberts-White,Security Module,6200.49,2025-10-23,LATAM,3
+874,369,Smith LLC,Hardware,19883.6,2026-03-25,EMEA,11
+875,227,Foley-Stephens,Analytics Add-on,3614.2,2024-01-12,APAC,17
+876,402,Young-Chapman,Software License,2691.23,2024-01-06,EMEA,23
+877,497,Ramos-Burke,Consulting Services,29820.0,2025-03-06,North America,15
+878,339,"Ramirez, Fuller and Wilkins",Cloud Storage,11125.31,2024-01-06,North America,7
+879,173,Hernandez Ltd,Consulting Services,3969.18,2024-07-07,LATAM,6
+880,283,Nash Ltd,Consulting Services,18330.0,2024-11-12,APAC,15
+881,205,"Evans, Knapp and Williams",Cloud Storage,33063.8,2025-06-07,APAC,22
+882,219,Martin LLC,Consulting Services,3196.56,2025-01-12,LATAM,3
+883,334,"Graves, Armstrong and Hart",Software License,11399.81,2025-07-07,EMEA,19
+884,86,"Riley, Huynh and Davis",Consulting Services,8036.25,2026-05-25,North America,15
+885,339,Merritt-Wilkins,Training,22016.2,2024-09-28,EMEA,20
+886,86,"Brown, Ruiz and Martinez",Hardware,5601.6,2025-11-18,North America,12
+887,421,Rose-Warren,Security Module,27226.22,2026-02-17,LATAM,14
+888,173,"Brown, Duncan and Krause",Support Plan,14385.84,2025-09-22,APAC,8
+889,248,Webb Ltd,Consulting Services,30257.04,2025-04-24,LATAM,24
+890,223,"Mitchell, Lynch and Stewart",Training,11562.8,2025-07-01,EMEA,20
+891,369,"Gomez, Anderson and Hart",Consulting Services,6305.28,2025-04-21,North America,6
+892,248,"Jimenez, Morton and Stephenson",Security Module,5642.46,2025-04-15,EMEA,9
+893,316,Krause-Smith,Security Module,32802.55,2024-07-29,North America,19
+894,14,"Robles, Mclaughlin and Clark",Cloud Storage,6021.6,2024-01-22,LATAM,16
+895,223,Gutierrez-Cook,Analytics Add-on,22759.88,2025-07-11,APAC,23
+896,68,"Lewis, Davidson and Vaughn",Software License,5658.6,2025-05-22,APAC,4
+897,225,Parker PLC,Software License,36402.56,2024-08-18,North America,16
+898,227,Wilson LLC,Training,26658.72,2025-05-13,LATAM,17
+899,316,"Carroll, Choi and Collier",Software License,12108.7,2024-11-05,EMEA,5
+900,227,Nielsen-Mendoza,Cloud Storage,7705.08,2024-06-24,LATAM,6
+901,181,Brewer Group,Analytics Add-on,2482.29,2025-03-05,EMEA,3
+902,227,Mcclain-Herrera,Consulting Services,3270.04,2024-05-20,LATAM,4
+903,231,Reilly-Brown,Analytics Add-on,22402.8,2024-10-30,APAC,24
+904,227,"Hardy, Stewart and Herrera",Training,41649.8,2025-04-17,APAC,20
+905,390,"Rivera, Hendricks and Flynn",Security Module,4938.48,2024-07-07,EMEA,6
+906,425,Ramirez Inc,Security Module,35415.6,2024-02-29,North America,22
+907,219,Sims-Kirby,Consulting Services,918.45,2024-11-03,North America,5
+908,412,Lopez-Wilson,Security Module,4056.39,2025-06-01,LATAM,9
+909,173,Thornton-Edwards,Cloud Storage,2399.04,2025-12-09,LATAM,16
+910,402,Miller-Wiley,Consulting Services,5209.6,2024-01-29,North America,16
+911,300,Robinson-Turner,Training,1647.45,2024-12-02,EMEA,3
+912,204,Strickland Inc,Training,31113.84,2024-04-11,EMEA,24
+913,466,Lloyd PLC,Consulting Services,1338.74,2025-02-06,LATAM,1
+914,68,Mclean-Oconnor,Hardware,15457.76,2024-05-19,APAC,8
+915,33,Thomas-Wiggins,Hardware,17192.2,2025-04-19,LATAM,10
+916,316,"Rhodes, Anderson and Hardy",Hardware,44201.79,2026-01-14,APAC,19
+917,193,"Hancock, Wilson and Collins",Security Module,248.6,2025-02-20,LATAM,1
+918,497,"Wiggins, Cook and Small",Software License,13552.2,2024-02-09,APAC,9
+919,58,"Reese, Johnson and Blake",Security Module,33070.59,2024-04-03,APAC,21
+920,437,Flores and Sons,Software License,2839.25,2025-08-01,APAC,5
+921,283,"Flores, Alexander and Wilson",Analytics Add-on,3744.62,2024-09-16,North America,2
+922,339,Wilson-Mullen,Analytics Add-on,4375.17,2024-05-15,North America,9
+923,33,Clark LLC,Analytics Add-on,3144.4,2025-05-22,APAC,7
+924,193,Thomas-Bush,Analytics Add-on,3125.76,2025-05-12,APAC,4
+925,483,Jackson LLC,Hardware,4648.3,2024-09-13,APAC,5
+926,416,Fernandez-Williams,Analytics Add-on,8747.06,2025-07-09,LATAM,7
+927,231,"Williams, Reyes and Miller",Hardware,28895.77,2024-01-27,LATAM,19
+928,316,"Carlson, Watkins and Huff",Analytics Add-on,10131.4,2024-12-21,North America,20
+929,58,"Kelly, Cook and Gonzalez",Security Module,15083.59,2025-09-25,EMEA,17
+930,193,"Miller, Livingston and Duran",Hardware,21469.28,2025-11-18,APAC,16
+931,402,Hess Ltd,Security Module,3416.0,2025-05-29,APAC,14
+932,193,Collins-Newman,Training,8632.85,2025-02-28,EMEA,5
+933,421,Hall-Walker,Software License,10835.02,2025-11-25,North America,14
+934,58,"Scott, Cox and White",Analytics Add-on,5332.9,2026-02-19,LATAM,17
+935,100,Mccormick-Khan,Training,25036.5,2026-04-11,APAC,15
+936,227,Jones Inc,Software License,4756.46,2025-02-14,North America,19
+937,402,Singleton-Campbell,Analytics Add-on,11856.78,2024-11-14,North America,6
+938,86,"Anderson, Garcia and Roth",Training,30772.7,2024-11-11,APAC,14
+939,466,Hawkins-Jones,Security Module,27954.0,2025-12-22,APAC,24
+940,296,Morales-Gutierrez,Hardware,3402.72,2024-09-30,APAC,6
+941,100,"Moore, Olson and Jones",Software License,19029.08,2025-07-16,LATAM,14
+942,173,"Garza, Mueller and Graham",Security Module,470.75,2024-07-07,LATAM,1
+943,339,"Benson, Thompson and Caldwell",Security Module,53156.84,2025-12-14,APAC,22
+944,489,"Andrews, Tucker and Vargas",Analytics Add-on,18675.8,2025-10-31,APAC,20
+945,86,"Davis, Wallace and Parker",Support Plan,1905.15,2025-02-23,North America,5
+946,33,"Rodriguez, Cervantes and Wise",Software License,55838.71,2025-01-02,EMEA,23
+947,412,Newman-Brown,Support Plan,8518.23,2024-12-09,LATAM,21
+948,497,Clay Ltd,Training,9319.32,2024-07-16,LATAM,18
+949,193,Guerrero Group,Hardware,17337.6,2026-01-03,EMEA,16
+950,193,Gilbert-West,Security Module,42512.88,2025-04-26,LATAM,24
+951,33,Evans-Bauer,Support Plan,22257.0,2024-07-05,APAC,15
+952,437,Robbins-Herman,Software License,2271.88,2025-09-07,North America,13
+953,497,"Smith, Downs and Powell",Analytics Add-on,25481.24,2026-06-16,LATAM,23
+954,466,Brown-Santana,Training,36822.8,2024-04-25,North America,20
+955,414,Warner LLC,Security Module,16132.35,2026-05-26,EMEA,13
+956,62,Glenn-Young,Cloud Storage,1642.2,2024-04-09,North America,17
+957,231,Garrett-Joseph,Security Module,22511.79,2025-09-28,North America,21
+958,414,Gardner-Bates,Cloud Storage,47009.2,2025-01-02,LATAM,20
+959,390,Peters LLC,Support Plan,445.27,2025-03-06,LATAM,1
+960,300,Roberts Ltd,Support Plan,9279.75,2026-01-31,APAC,15
+961,483,Jones Inc,Consulting Services,38169.65,2024-04-23,APAC,23
+962,334,Barrett-Proctor,Cloud Storage,29274.7,2024-05-10,LATAM,14
+963,204,May Group,Hardware,11153.2,2024-05-03,LATAM,20
+964,181,"Munoz, Simmons and White",Security Module,3232.44,2026-02-18,North America,6
+965,369,"Wilkins, Cruz and Perez",Support Plan,12703.2,2025-04-06,North America,16
+966,33,Lane Ltd,Cloud Storage,26498.64,2025-01-19,EMEA,12
+967,205,"Adams, House and Johnston",Hardware,2181.61,2024-08-02,APAC,17
+968,390,Carroll Ltd,Hardware,6252.12,2024-01-31,EMEA,4
+969,414,"Olson, Vaughn and Thomas",Cloud Storage,22360.23,2024-11-29,North America,9
+970,425,Marshall-Miller,Hardware,20213.82,2025-10-24,North America,9
+971,391,Sanchez Ltd,Hardware,36127.35,2026-03-17,North America,15
+972,489,"Miller, Schultz and Yates",Hardware,39325.6,2025-11-02,North America,20
+973,416,Berger PLC,Hardware,1837.04,2024-10-10,EMEA,4
+974,316,Gibson-Escobar,Security Module,11006.76,2025-12-06,LATAM,6
+975,100,Fisher-Yu,Cloud Storage,8176.9,2025-06-04,EMEA,5
+976,173,Jackson-Neal,Analytics Add-on,7880.74,2025-12-24,North America,7
+977,225,Acosta-Elliott,Consulting Services,14179.68,2025-06-25,North America,16
+978,231,Lane-Berry,Analytics Add-on,21626.88,2024-02-25,APAC,12
+979,497,Lamb-Weber,Analytics Add-on,14329.92,2025-08-17,EMEA,22
+980,181,Martinez Inc,Analytics Add-on,14879.9,2024-09-16,LATAM,14
+981,421,King-Gilbert,Software License,20599.7,2026-02-10,LATAM,22
+982,193,Smith-Rodriguez,Hardware,1859.25,2024-09-06,North America,25
+983,296,"Stevenson, Hopkins and Wood",Consulting Services,11374.44,2024-06-07,LATAM,11
+984,62,"Young, White and Rose",Consulting Services,24830.26,2024-06-07,North America,13
+985,497,Coffey PLC,Training,46177.56,2024-01-30,LATAM,23
+986,339,Monroe Group,Training,38872.68,2026-04-26,APAC,22
+987,300,Guerrero Ltd,Consulting Services,2076.16,2025-11-28,LATAM,1
+988,391,Lane LLC,Security Module,11604.18,2025-07-31,APAC,21
+989,339,Campos-Wilson,Training,13334.25,2024-02-19,North America,25
+990,58,Alvarez-Alvarez,Consulting Services,15651.18,2024-05-31,APAC,18
+991,223,"Hall, Vega and Price",Training,3910.8,2026-05-09,APAC,3
+992,497,"Berg, Smith and Ho",Training,644.28,2024-08-25,EMEA,6
+993,278,"Stewart, Moreno and Blanchard",Hardware,26057.52,2025-02-10,North America,24
+994,316,"Walsh, Blanchard and Reynolds",Cloud Storage,14275.08,2024-03-29,North America,9
+995,62,Rogers-Adams,Hardware,41121.5,2026-04-11,LATAM,25
+996,278,"Silva, Murray and Leonard",Security Module,35250.7,2024-03-30,APAC,19
+997,225,"Chapman, Lee and Rogers",Support Plan,59353.2,2024-08-07,APAC,24
+998,278,Edwards Inc,Consulting Services,16839.6,2025-09-17,LATAM,10
+999,421,Smith Inc,Cloud Storage,15760.8,2025-09-01,EMEA,24
+1000,316,"Griffin, Robinson and Campbell",Analytics Add-on,4351.05,2025-04-20,LATAM,15

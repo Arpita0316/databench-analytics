@@ -1,0 +1,501 @@
+employee_id,full_name,email,department,job_title,salary,performance_score,hire_date,is_active
+1,Danielle Johnson,danielle.johnson@company.com,Engineering,Software Engineer,72346.76,2.0,2018-02-20,True
+2,Jeffrey Doyle,jeffrey.doyle@company.com,Product,Product Manager,139524.63,1.6,2022-09-22,True
+3,Patricia Miller,patricia.miller@company.com,Finance,Financial Analyst,81837.35,4.0,2019-10-25,True
+4,Anthony Robinson,anthony.robinson@company.com,Operations,Operations Analyst,78476.27,2.5,2020-10-07,True
+5,Anthony Gonzalez,anthony.gonzalez@company.com,Marketing,SEO Analyst,75207.52,2.0,2022-06-02,True
+6,Amy Robinson,amy.robinson@company.com,Customer Support,Support Specialist,67782.38,1.8,2021-09-22,True
+7,Lisa Smith,lisa.smith@company.com,IT,Systems Administrator,59594.64,3.4,2024-03-13,True
+8,Helen Peterson,helen.peterson@company.com,Operations,Operations Analyst,81561.22,4.4,2016-10-10,True
+9,Susan Rogers,susan.rogers@company.com,Customer Support,Customer Success Manager,119614.43,1.7,2016-01-22,True
+10,Colin Abbott,colin.abbott@company.com,HR,HR Generalist,62329.67,2.8,2021-11-21,True
+11,Lindsay Blair,lindsay.blair@company.com,Customer Support,Support Specialist,76105.43,2.2,2021-02-13,True
+12,Teresa Gray,teresa.gray@company.com,Engineering,Senior Engineer,116365.6,2.4,2021-04-20,True
+13,Maria Montgomery,maria.montgomery@company.com,HR,Recruiter,90285.56,4.2,2024-11-01,True
+14,Barbara Bush,barbara.bush@company.com,Sales,Sales Manager,130058.24,1.7,2015-07-11,True
+15,Jeremy Roberts,jeremy.roberts@company.com,IT,IT Manager,125733.89,3.8,2015-11-29,True
+16,Jesse Garcia,jesse.garcia@company.com,Legal,Legal Counsel,69188.91,4.1,2018-03-04,True
+17,Cynthia Diaz,cynthia.diaz@company.com,IT,Systems Administrator,75859.89,5.0,2019-03-24,True
+18,Jason Adams,jason.adams@company.com,Legal,Legal Counsel,62222.06,2.0,2025-09-09,True
+19,Deborah Lynch,deborah.lynch@company.com,Operations,Logistics Coordinator,66905.83,2.8,2016-12-14,True
+20,Jessica Martin,jessica.martin@company.com,Product,Product Analyst,94132.35,4.5,2019-05-01,False
+21,Veronica Bowman,veronica.bowman@company.com,Engineering,Engineering Manager,148429.94,2.7,2021-05-10,True
+22,Gabrielle Cameron,gabrielle.cameron@company.com,Marketing,SEO Analyst,65097.36,4.0,2023-11-10,True
+23,Jeremy Johnson,jeremy.johnson@company.com,Product,Product Manager,135384.08,1.9,2018-08-08,True
+24,Joseph Clark,joseph.clark@company.com,Product,UX Researcher,48056.79,4.2,2025-10-05,True
+25,Nancy Edwards,nancy.edwards@company.com,Product,Product Manager,139947.23,3.2,2022-06-25,True
+26,Randall Rocha,randall.rocha@company.com,Customer Support,Support Team Lead,121972.62,2.3,2020-03-27,True
+27,Joseph Wright,joseph.wright@company.com,Engineering,Software Engineer,89480.7,4.9,2021-05-29,True
+28,Jose Richards,jose.richards@company.com,Marketing,Content Strategist,93405.46,2.1,2025-04-01,True
+29,Reginald Robinson,reginald.robinson@company.com,IT,Systems Administrator,63578.27,4.1,2026-05-21,True
+30,William Davis,william.davis@company.com,HR,People Operations Lead,159757.47,3.8,2015-07-16,True
+31,Daniel Burton,daniel.burton@company.com,Product,Product Analyst,68630.13,2.3,2024-01-16,True
+32,Robert Brown,robert.brown@company.com,IT,IT Manager,121505.74,2.3,2019-05-10,True
+33,Wendy Rice,wendy.rice@company.com,Sales,Account Executive,63108.4,4.5,2026-01-31,True
+34,Michelle Smith,michelle.smith@company.com,Finance,Finance Manager,143448.89,2.2,2023-03-24,True
+35,Erin Herrera,erin.herrera@company.com,IT,IT Manager,133633.55,4.2,2018-01-17,True
+36,Danielle Rodriguez,danielle.rodriguez@company.com,Finance,Financial Analyst,67907.92,3.0,2019-12-18,True
+37,Shawn Mckay,shawn.mckay@company.com,Legal,Compliance Officer,58467.29,4.9,2024-12-30,True
+38,Jose Mason,jose.mason@company.com,Operations,Logistics Coordinator,75179.08,4.5,2017-01-14,True
+39,Rita Harrell,rita.harrell@company.com,Finance,Controller,53437.63,2.5,2018-05-29,True
+40,Danielle Lynch,danielle.lynch@company.com,Engineering,DevOps Engineer,46011.77,5.0,2016-09-29,True
+41,Kathryn Ryan,kathryn.ryan@company.com,Engineering,Senior Engineer,101652.44,3.2,2023-11-21,True
+42,Alyssa Smith,alyssa.smith@company.com,Operations,Operations Analyst,69939.11,1.5,2018-09-13,True
+43,Andrew Hickman,andrew.hickman@company.com,Legal,Paralegal,85897.75,4.1,2025-01-11,True
+44,Marie Parker,marie.parker@company.com,Legal,Legal Counsel,50934.16,4.9,2015-08-30,True
+45,Natalie Arroyo,natalie.arroyo@company.com,Product,Product Manager,147398.78,1.7,2015-12-24,True
+46,Todd Jones,todd.jones@company.com,Product,UX Researcher,46137.59,3.3,2023-09-06,True
+47,Katie Anderson,katie.anderson@company.com,Engineering,Software Engineer,53075.51,4.8,2020-06-04,True
+48,Andrea Baker,andrea.baker@company.com,IT,IT Manager,111987.08,1.8,2024-12-16,True
+49,Rodney Lewis,rodney.lewis@company.com,IT,IT Manager,125818.49,2.4,2021-02-26,True
+50,Jessica Harris,jessica.harris@company.com,Customer Support,Support Specialist,72968.44,2.0,2018-07-23,True
+51,Wanda Santos,wanda.santos@company.com,Legal,Paralegal,45186.31,3.7,2020-01-01,True
+52,Zachary Martinez,zachary.martinez@company.com,Engineering,Software Engineer,55117.69,2.0,2017-07-25,True
+53,Matthew Chapman,matthew.chapman@company.com,Engineering,Senior Engineer,109781.08,2.1,2017-08-17,True
+54,Jeffrey Jones,jeffrey.jones@company.com,HR,HR Generalist,92952.68,1.9,2022-03-16,True
+55,Jeremy Whitehead,jeremy.whitehead@company.com,HR,HR Generalist,59848.33,2.0,2024-10-23,True
+56,Chad Young,chad.young@company.com,Finance,Finance Manager,120179.87,3.7,2022-08-20,True
+57,Jason Anderson,jason.anderson@company.com,Legal,Paralegal,46845.97,3.0,2025-09-05,True
+58,Ashley Kennedy,ashley.kennedy@company.com,Sales,Sales Manager,148555.96,3.7,2023-12-16,True
+59,Lindsey Lee,lindsey.lee@company.com,Legal,Compliance Officer,81827.21,1.9,2016-02-09,True
+60,Ryan Henderson,ryan.henderson@company.com,Marketing,Marketing Specialist,90037.85,3.5,2020-05-01,True
+61,Jessica Nunez,jessica.nunez@company.com,Marketing,Marketing Specialist,74247.75,4.6,2026-03-26,True
+62,Corey Powell,corey.powell@company.com,Sales,Sales Manager,120503.83,2.4,2018-11-15,True
+63,Michelle Wright,michelle.wright@company.com,Product,Product Analyst,94215.11,4.1,2017-03-03,True
+64,Shane Henderson,shane.henderson@company.com,Finance,Accountant,62628.32,1.6,2018-03-07,True
+65,John Leblanc,john.leblanc@company.com,Customer Support,Support Team Lead,150111.76,4.5,2020-01-22,True
+66,Michelle Pierce,michelle.pierce@company.com,HR,Recruiter,52650.83,1.6,2015-07-30,True
+67,Yvette Huff,yvette.huff@company.com,Finance,Controller,74155.73,4.3,2026-01-22,True
+68,Sara Allison,sara.allison@company.com,Sales,Account Executive,74847.86,4.5,2016-11-24,True
+69,Todd Lewis,todd.lewis@company.com,HR,HR Manager,142074.09,2.9,2019-07-30,True
+70,Brian Gray,brian.gray@company.com,Product,Product Analyst,93177.11,1.9,2026-03-31,True
+71,Joseph Bowers,joseph.bowers@company.com,Marketing,Marketing Manager,111912.86,3.6,2020-03-11,True
+72,Rodney Bernard,rodney.bernard@company.com,Customer Support,Support Team Lead,140310.44,3.3,2026-05-12,True
+73,Angela Higgins,angela.higgins@company.com,IT,IT Support Specialist,72641.68,4.0,2016-10-07,False
+74,Kenneth Novak,kenneth.novak@company.com,Product,UX Researcher,52284.43,1.7,2021-08-11,True
+75,Amy Adkins,amy.adkins@company.com,Customer Support,Customer Success Manager,125695.78,4.5,2015-08-27,True
+76,Breanna Shaw,breanna.shaw@company.com,HR,HR Manager,143344.65,2.6,2024-09-24,True
+77,Eric Yu,eric.yu@company.com,Product,Product Manager,119592.0,3.8,2015-11-30,True
+78,Jacob Larson,jacob.larson@company.com,Marketing,Marketing Manager,130303.76,4.4,2022-09-15,True
+79,Joe Wilson,joe.wilson@company.com,Finance,Controller,78949.65,3.0,2025-02-28,True
+80,John Wheeler,john.wheeler@company.com,Legal,Compliance Officer,58177.01,2.5,2022-01-26,True
+81,Robert Silva,robert.silva@company.com,IT,Systems Administrator,61368.47,4.1,2020-12-19,True
+82,Sarah Harris,sarah.harris@company.com,Finance,Accountant,45488.51,2.4,2023-03-05,True
+83,John Foster,john.foster@company.com,Engineering,DevOps Engineer,91584.11,3.5,2022-09-01,True
+84,Kevin Stewart,kevin.stewart@company.com,Operations,Operations Manager,129982.64,2.0,2023-08-01,True
+85,Charles Ellis,charles.ellis@company.com,Engineering,DevOps Engineer,48517.73,4.9,2026-05-25,True
+86,Wendy Jones,wendy.jones@company.com,Sales,Account Executive,54129.24,4.3,2017-06-07,True
+87,Joseph Mahoney,joseph.mahoney@company.com,Product,UX Researcher,93501.19,4.6,2025-01-20,True
+88,Natasha Wood,natasha.wood@company.com,Product,Product Analyst,89917.08,3.4,2016-10-19,True
+89,Martha Warner,martha.warner@company.com,Legal,Paralegal,87553.3,4.4,2021-12-25,True
+90,Vanessa Valdez,vanessa.valdez@company.com,Product,Product Analyst,83802.45,2.5,2015-02-02,True
+91,Lisa Evans,lisa.evans@company.com,HR,Recruiter,75075.43,4.6,2022-07-28,True
+92,Sheila Taylor,sheila.taylor@company.com,Marketing,Content Strategist,85818.49,4.0,2016-04-26,False
+93,Daniel Tran,daniel.tran@company.com,Operations,Operations Manager,137130.56,3.0,2018-02-09,True
+94,Cassandra Robbins,cassandra.robbins@company.com,Operations,Operations Manager,155241.92,3.5,2017-04-28,True
+95,Cynthia Baker,cynthia.baker@company.com,IT,Systems Administrator,65176.88,2.7,2020-07-29,True
+96,Rebecca Mathis,rebecca.mathis@company.com,Operations,Logistics Coordinator,87425.47,3.4,2016-01-20,True
+97,Rodney Hill,rodney.hill@company.com,Finance,Controller,50458.71,3.2,2015-01-15,True
+98,Kellie Walsh,kellie.walsh@company.com,Operations,Logistics Coordinator,69951.34,3.1,2017-12-28,True
+99,Joyce Arnold,joyce.arnold@company.com,IT,IT Manager,111348.32,2.9,2019-11-19,True
+100,Alec Jones,alec.jones@company.com,Sales,Sales Representative,69070.98,3.1,2025-01-29,False
+101,Rebecca Gardner,rebecca.gardner@company.com,Operations,Operations Manager,120583.01,2.6,2024-07-11,True
+102,Brandi Hernandez,brandi.hernandez@company.com,Operations,Operations Manager,147600.49,4.4,2016-06-15,True
+103,Kyle Nolan,kyle.nolan@company.com,Engineering,DevOps Engineer,59980.49,1.7,2024-02-02,True
+104,Michelle Nolan,michelle.nolan@company.com,Finance,Financial Analyst,88436.99,3.8,2017-05-25,True
+105,John Garcia,john.garcia@company.com,Finance,Accountant,57426.71,2.3,2023-11-27,True
+106,Nicole Russell,nicole.russell@company.com,Engineering,Senior Engineer,113601.36,2.4,2022-01-31,True
+107,Eric Spears,eric.spears@company.com,IT,IT Manager,158186.74,4.0,2024-11-13,True
+108,Theresa Cochran,theresa.cochran@company.com,Marketing,Marketing Manager,115404.94,1.6,2025-01-22,True
+109,Angel Doyle,angel.doyle@company.com,Operations,Operations Manager,157073.53,2.2,2018-10-16,True
+110,Sarah Pham,sarah.pham@company.com,Finance,Financial Analyst,85915.79,2.6,2024-11-11,True
+111,Lisa Adams,lisa.adams@company.com,Engineering,Software Engineer,80982.36,3.8,2023-12-27,False
+112,Daniel Brennan,daniel.brennan@company.com,Customer Support,Support Specialist,90487.27,4.4,2024-10-19,True
+113,Jeffrey Velasquez,jeffrey.velasquez@company.com,Customer Support,Customer Success Manager,154578.75,3.1,2020-04-03,True
+114,Kevin Pope,kevin.pope@company.com,Marketing,Marketing Manager,140795.62,4.7,2017-08-06,True
+115,Andrew Lee,andrew.lee@company.com,Legal,Paralegal,74669.14,2.4,2018-09-30,True
+116,Michelle Rasmussen,michelle.rasmussen@company.com,HR,People Operations Lead,122193.17,3.1,2018-03-09,True
+117,Darlene Ross,darlene.ross@company.com,Operations,Operations Manager,111435.0,4.5,2026-03-14,True
+118,Amanda Crosby,amanda.crosby@company.com,Finance,Finance Manager,149891.62,2.7,2016-04-25,True
+119,Tara White,tara.white@company.com,HR,HR Generalist,46712.26,4.0,2025-12-26,True
+120,Joseph Rodriguez,joseph.rodriguez@company.com,Finance,Controller,78445.24,1.6,2019-12-17,True
+121,Jessica Edwards,jessica.edwards@company.com,Operations,Logistics Coordinator,72299.15,3.8,2021-12-02,True
+122,William Cruz,william.cruz@company.com,Product,UX Researcher,77765.11,4.1,2021-07-31,True
+123,Jonathan Fletcher,jonathan.fletcher@company.com,Legal,Paralegal,72542.11,1.9,2015-01-08,True
+124,Sara Ryan,sara.ryan@company.com,Engineering,Senior Engineer,102661.64,4.1,2023-03-19,True
+125,Judy Lambert,judy.lambert@company.com,IT,IT Manager,139839.54,4.9,2019-02-27,True
+126,Chad Beck,chad.beck@company.com,HR,Recruiter,70383.25,1.5,2018-10-08,True
+127,Lee Charles,lee.charles@company.com,HR,HR Generalist,56067.18,3.9,2023-03-20,True
+128,Kevin Parker,kevin.parker@company.com,Legal,Legal Counsel,56481.28,3.1,2019-08-30,True
+129,Richard Phillips,richard.phillips@company.com,Marketing,Marketing Specialist,72574.35,4.5,2016-06-14,True
+130,Robert Bentley,robert.bentley@company.com,Engineering,DevOps Engineer,67222.47,3.7,2022-09-24,False
+131,Raven Gilbert,raven.gilbert@company.com,Marketing,Marketing Manager,114259.05,2.4,2018-06-08,True
+132,Amy Smith,amy.smith@company.com,Operations,Logistics Coordinator,82883.81,3.7,2018-04-11,True
+133,Russell Carpenter,russell.carpenter@company.com,Operations,Operations Manager,155425.22,2.5,2022-06-22,True
+134,Steven Ramos,steven.ramos@company.com,Operations,Operations Manager,138431.47,1.7,2017-06-09,True
+135,Thomas Santana,thomas.santana@company.com,Engineering,Senior Engineer,120020.6,2.4,2024-02-01,True
+136,Gene Miller,gene.miller@company.com,Finance,Accountant,48130.65,2.9,2020-11-18,True
+137,Cynthia Rogers,cynthia.rogers@company.com,Legal,Paralegal,49629.52,4.0,2024-05-05,True
+138,Karen Chambers,karen.chambers@company.com,Legal,Legal Counsel,63478.22,4.3,2017-07-25,True
+139,James Johnson,james.johnson@company.com,Finance,Controller,55891.25,3.8,2017-10-17,True
+140,Thomas Atkinson,thomas.atkinson@company.com,Marketing,Marketing Specialist,66789.14,4.3,2015-10-31,True
+141,Robert Soto,robert.soto@company.com,IT,Systems Administrator,68730.61,3.9,2017-03-21,True
+142,Heather Snyder,heather.snyder@company.com,HR,People Operations Lead,131887.94,3.6,2017-10-14,True
+143,Diana Smith,diana.smith@company.com,Customer Support,Customer Success Manager,122518.4,1.8,2023-07-28,True
+144,Kayla Rodriguez,kayla.rodriguez@company.com,IT,IT Manager,157539.31,5.0,2019-11-08,True
+145,Gregory Rubio,gregory.rubio@company.com,HR,HR Generalist,54410.02,3.8,2020-11-29,True
+146,Brent Wright,brent.wright@company.com,Marketing,SEO Analyst,84043.54,3.2,2024-09-06,True
+147,Stephen Solis,stephen.solis@company.com,Customer Support,Support Team Lead,126665.42,3.8,2022-08-15,True
+148,Vanessa Larson,vanessa.larson@company.com,Customer Support,Support Team Lead,144683.68,2.5,2025-11-04,True
+149,Patricia Salazar,patricia.salazar@company.com,Product,Product Manager,132741.3,2.6,2023-03-18,True
+150,William Rivas,william.rivas@company.com,Operations,Logistics Coordinator,89747.82,1.5,2021-04-03,True
+151,Phyllis Manning,phyllis.manning@company.com,Legal,Paralegal,48751.65,2.8,2020-06-01,True
+152,Jonathon Wright,jonathon.wright@company.com,Legal,Legal Counsel,50341.12,2.0,2022-04-12,True
+153,Katie Boyd,katie.boyd@company.com,Legal,Legal Counsel,64462.94,3.6,2022-02-25,True
+154,Joshua Jones,joshua.jones@company.com,Marketing,Marketing Manager,137541.95,3.4,2018-04-06,True
+155,Joseph Flores,joseph.flores@company.com,Engineering,DevOps Engineer,57954.19,2.0,2021-03-01,True
+156,Devon Hall,devon.hall@company.com,HR,HR Manager,130774.52,3.2,2022-12-03,True
+157,Jasmine Brown,jasmine.brown@company.com,Legal,Compliance Officer,52671.72,4.7,2019-08-27,True
+158,Amy Perry,amy.perry@company.com,Marketing,Marketing Specialist,73287.42,4.3,2017-05-12,True
+159,Robert Stein,robert.stein@company.com,Product,Product Analyst,89616.48,2.5,2021-09-01,True
+160,Heather Gates,heather.gates@company.com,IT,IT Manager,159945.12,3.2,2023-09-27,True
+161,Omar Smith,omar.smith@company.com,Product,Product Analyst,75353.72,3.4,2019-01-06,True
+162,Karen Castaneda,karen.castaneda@company.com,Legal,Paralegal,64615.49,2.3,2025-11-18,True
+163,Robert Adkins,robert.adkins@company.com,Operations,Operations Analyst,74545.29,3.2,2021-03-26,True
+164,Carrie Walker,carrie.walker@company.com,Operations,Operations Manager,159420.7,4.3,2017-07-03,True
+165,Ryan Johnson,ryan.johnson@company.com,Marketing,SEO Analyst,93944.73,1.9,2018-11-02,True
+166,Erin Powell,erin.powell@company.com,Customer Support,Support Specialist,91225.71,3.0,2016-11-19,True
+167,Tanner Anderson,tanner.anderson@company.com,Legal,Legal Counsel,53199.57,3.8,2022-02-07,True
+168,Anthony Long,anthony.long@company.com,Legal,Paralegal,83697.78,2.9,2021-06-10,True
+169,Anthony Day,anthony.day@company.com,Customer Support,Customer Success Manager,152967.11,2.8,2016-07-19,True
+170,Steven Williams,steven.williams@company.com,Legal,Compliance Officer,57349.19,2.3,2019-04-30,True
+171,Jason Murphy,jason.murphy@company.com,HR,Recruiter,53679.43,1.8,2023-09-09,True
+172,Nicholas Walton,nicholas.walton@company.com,Engineering,DevOps Engineer,58880.02,4.7,2024-06-30,False
+173,Johnny Miller,johnny.miller@company.com,Sales,Sales Manager,127923.17,3.0,2015-03-22,True
+174,Amber Cooke,amber.cooke@company.com,Operations,Logistics Coordinator,85454.01,2.1,2018-12-29,True
+175,Debra Harrington,debra.harrington@company.com,IT,Systems Administrator,54953.35,3.5,2022-06-10,True
+176,Karen Herring,karen.herring@company.com,HR,People Operations Lead,122766.34,1.5,2017-04-11,True
+177,Andrew Hernandez,andrew.hernandez@company.com,HR,Recruiter,53834.6,2.7,2016-06-10,True
+178,Elizabeth Elliott,elizabeth.elliott@company.com,Operations,Logistics Coordinator,72502.95,4.5,2017-06-27,True
+179,Holly Wang,holly.wang@company.com,Operations,Operations Manager,115332.66,2.8,2016-11-30,True
+180,Catherine Adkins,catherine.adkins@company.com,HR,HR Manager,111096.98,4.4,2016-04-22,True
+181,Lori Oconnell,lori.oconnell@company.com,Sales,Sales Representative,89985.17,4.7,2016-03-26,True
+182,Anthony Collins,anthony.collins@company.com,Finance,Finance Manager,120950.23,2.2,2022-09-24,True
+183,Susan Sanders,susan.sanders@company.com,Marketing,Marketing Specialist,92102.11,3.8,2023-02-28,True
+184,Charles Vaughn,charles.vaughn@company.com,Legal,Legal Counsel,86970.79,1.8,2022-02-27,True
+185,Curtis Barton,curtis.barton@company.com,Operations,Operations Analyst,71023.84,4.3,2024-09-14,True
+186,Caroline Martinez,caroline.martinez@company.com,Customer Support,Customer Success Manager,135089.74,2.5,2026-03-25,True
+187,Kimberly Reed,kimberly.reed@company.com,Legal,Paralegal,89126.98,3.1,2019-11-21,True
+188,Mitchell Hunter,mitchell.hunter@company.com,Finance,Controller,67709.09,2.9,2018-11-23,True
+189,Melissa Short,melissa.short@company.com,Engineering,DevOps Engineer,85184.85,3.9,2016-03-15,True
+190,Susan Reid,susan.reid@company.com,Customer Support,Support Specialist,85245.1,3.2,2024-06-16,True
+191,Jasmine Graham,jasmine.graham@company.com,Product,Product Analyst,92457.68,2.3,2023-05-18,False
+192,Tammy Nelson,tammy.nelson@company.com,Legal,Compliance Officer,84477.18,1.9,2024-03-23,False
+193,Amanda Webb,amanda.webb@company.com,Sales,Sales Manager,159796.37,1.9,2019-12-21,True
+194,Jessica Adams,jessica.adams@company.com,Product,Product Manager,129432.29,2.8,2024-09-20,True
+195,Mariah Miller,mariah.miller@company.com,Product,Product Analyst,82620.21,4.0,2025-01-23,True
+196,John Marshall,john.marshall@company.com,Engineering,DevOps Engineer,93171.59,2.5,2021-12-19,True
+197,Nicholas Johnson,nicholas.johnson@company.com,Finance,Controller,93516.66,4.5,2024-09-17,True
+198,Hunter Lewis,hunter.lewis@company.com,Customer Support,Customer Success Manager,155084.81,3.8,2024-02-09,False
+199,Matthew Beard,matthew.beard@company.com,HR,Recruiter,63980.22,4.4,2023-01-02,True
+200,Joshua Smith,joshua.smith@company.com,Finance,Financial Analyst,66517.36,2.7,2025-10-27,True
+201,Christopher Cortez,christopher.cortez@company.com,IT,IT Support Specialist,67058.3,4.2,2020-07-29,True
+202,Katherine Vaughn,katherine.vaughn@company.com,Finance,Accountant,88231.06,4.3,2022-05-16,True
+203,Travis Mcguire,travis.mcguire@company.com,HR,Recruiter,55804.31,4.3,2016-01-23,True
+204,Jeffrey Holt,jeffrey.holt@company.com,Sales,Account Executive,52164.85,4.3,2018-06-30,True
+205,Bonnie Kennedy,bonnie.kennedy@company.com,Sales,Account Executive,66571.97,4.1,2021-01-22,True
+206,Ronald Reese,ronald.reese@company.com,Engineering,DevOps Engineer,88340.51,3.3,2018-10-11,True
+207,Jacqueline Nelson,jacqueline.nelson@company.com,Product,Product Manager,157270.78,1.7,2017-11-14,True
+208,David Lee,david.lee@company.com,Product,Product Analyst,78741.28,4.9,2016-05-13,False
+209,Amanda Gill,amanda.gill@company.com,Legal,Paralegal,85582.92,3.2,2017-02-10,True
+210,Javier Washington,javier.washington@company.com,Engineering,Software Engineer,83248.92,1.7,2023-04-09,True
+211,Tiffany Warren,tiffany.warren@company.com,IT,IT Manager,145607.64,2.8,2018-03-25,True
+212,Craig Lee,craig.lee@company.com,HR,People Operations Lead,135277.55,3.0,2017-08-06,True
+213,Harry Smith,harry.smith@company.com,Engineering,Senior Engineer,112202.8,4.6,2021-02-04,True
+214,Joshua Mccann,joshua.mccann@company.com,Legal,Paralegal,86888.38,2.6,2021-04-25,True
+215,Heidi Martinez,heidi.martinez@company.com,HR,HR Manager,157679.63,3.9,2024-11-29,True
+216,Travis Salas,travis.salas@company.com,Engineering,Software Engineer,53637.53,4.1,2021-07-21,True
+217,Taylor Alexander,taylor.alexander@company.com,Marketing,Marketing Specialist,82593.95,3.5,2017-02-07,True
+218,Brett Everett,brett.everett@company.com,Engineering,DevOps Engineer,91208.22,4.8,2020-06-14,True
+219,Lynn Morales,lynn.morales@company.com,Sales,Sales Manager,140020.5,2.7,2015-11-05,True
+220,Crystal Brown,crystal.brown@company.com,Finance,Accountant,71727.35,1.9,2016-09-14,True
+221,Anna Torres,anna.torres@company.com,Customer Support,Support Specialist,87878.17,3.5,2026-05-06,True
+222,David Duran,david.duran@company.com,Product,UX Researcher,57179.9,3.8,2021-12-02,True
+223,Krystal Perez,krystal.perez@company.com,Sales,Account Executive,86080.96,2.6,2020-12-18,True
+224,Shannon Ramos,shannon.ramos@company.com,Sales,Account Executive,56326.42,2.9,2024-10-26,True
+225,Veronica Torres,veronica.torres@company.com,Sales,Sales Representative,52523.89,3.1,2022-02-02,True
+226,Chelsea Singh,chelsea.singh@company.com,HR,HR Manager,148841.78,3.5,2025-10-25,True
+227,Jared Clark,jared.clark@company.com,Sales,Account Executive,60088.72,1.7,2022-07-16,True
+228,Eric Thompson,eric.thompson@company.com,Legal,Compliance Officer,79569.85,3.0,2015-11-09,True
+229,Aaron Hayes,aaron.hayes@company.com,Product,Product Manager,127258.64,1.9,2021-10-11,True
+230,Kelly Hall,kelly.hall@company.com,IT,Systems Administrator,66362.52,2.9,2023-01-26,True
+231,Jacqueline Gibson,jacqueline.gibson@company.com,Sales,Account Executive,93359.72,4.2,2022-11-05,True
+232,Sandra French,sandra.french@company.com,HR,HR Manager,115999.22,3.2,2022-02-18,True
+233,Donna Peck,donna.peck@company.com,Marketing,SEO Analyst,80977.47,2.3,2019-11-08,True
+234,Amy Holland,amy.holland@company.com,Customer Support,Support Specialist,76912.14,4.1,2025-05-15,True
+235,Margaret Jones,margaret.jones@company.com,Legal,Legal Counsel,82272.77,3.5,2016-11-22,True
+236,Kyle Curry,kyle.curry@company.com,Operations,Operations Manager,115758.67,1.6,2021-07-01,True
+237,Keith Martinez,keith.martinez@company.com,IT,Systems Administrator,67643.9,4.5,2022-11-11,True
+238,Holly Bender,holly.bender@company.com,IT,Systems Administrator,52915.33,2.6,2020-09-17,True
+239,Troy Miller,troy.miller@company.com,Customer Support,Support Specialist,67291.38,3.7,2015-06-16,True
+240,Ryan Morris,ryan.morris@company.com,Finance,Finance Manager,127554.99,4.9,2017-11-09,True
+241,Christopher Hayden,christopher.hayden@company.com,Marketing,Content Strategist,47928.88,2.2,2024-07-17,True
+242,Barbara Sampson,barbara.sampson@company.com,Engineering,Senior Engineer,133051.69,3.7,2026-05-30,True
+243,Emily Adams,emily.adams@company.com,IT,IT Manager,132445.26,4.7,2015-06-17,True
+244,Katelyn Ruiz,katelyn.ruiz@company.com,IT,Systems Administrator,69528.72,1.7,2022-06-09,True
+245,Sabrina White,sabrina.white@company.com,HR,HR Manager,139570.99,2.7,2021-09-06,True
+246,Cynthia Vasquez,cynthia.vasquez@company.com,Legal,Paralegal,46137.8,4.4,2016-01-16,True
+247,Michael Cook,michael.cook@company.com,Engineering,DevOps Engineer,82409.88,4.8,2022-08-25,True
+248,Mia Rivera,mia.rivera@company.com,Sales,Sales Director,213633.5,3.5,2022-12-01,True
+249,Keith Landry,keith.landry@company.com,IT,Systems Administrator,64154.45,3.1,2024-04-14,True
+250,Andrea Gibson,andrea.gibson@company.com,Customer Support,Customer Success Manager,114216.46,3.8,2018-08-04,False
+251,Marcus Cordova,marcus.cordova@company.com,Legal,Paralegal,52277.96,4.7,2019-08-13,True
+252,Xavier Travis,xavier.travis@company.com,Customer Support,Customer Success Manager,139894.29,4.3,2022-07-04,True
+253,Amy Gutierrez,amy.gutierrez@company.com,Engineering,Engineering Manager,114725.3,3.9,2017-02-21,True
+254,Michael Avila,michael.avila@company.com,IT,IT Support Specialist,75000.86,3.5,2022-02-20,True
+255,Kathleen Harris,kathleen.harris@company.com,Customer Support,Support Team Lead,158384.83,3.9,2021-04-08,True
+256,Sara Kim,sara.kim@company.com,IT,IT Manager,156900.11,2.6,2022-12-21,True
+257,David Dudley,david.dudley@company.com,Customer Support,Support Specialist,85103.49,4.4,2021-12-13,True
+258,John Moore,john.moore@company.com,Product,Product Manager,142301.24,3.0,2021-04-15,True
+259,Andrea Davis,andrea.davis@company.com,Customer Support,Support Team Lead,119013.15,2.2,2026-04-29,True
+260,Robin Murray,robin.murray@company.com,Legal,Legal Counsel,64999.53,2.0,2016-05-04,True
+261,Marilyn Jimenez,marilyn.jimenez@company.com,Engineering,Software Engineer,91291.78,3.7,2023-03-07,True
+262,William Hill,william.hill@company.com,Marketing,Content Strategist,61626.9,4.2,2024-07-11,True
+263,Tina Sanchez,tina.sanchez@company.com,Marketing,SEO Analyst,66310.77,2.8,2021-04-17,True
+264,Patrick Weeks,patrick.weeks@company.com,Legal,Compliance Officer,87571.73,4.2,2020-10-19,True
+265,Natasha Shields,natasha.shields@company.com,Finance,Finance Manager,158279.83,4.2,2018-02-25,True
+266,Kristy Perry,kristy.perry@company.com,Finance,Finance Manager,143915.34,3.5,2025-08-30,True
+267,William Hoover,william.hoover@company.com,HR,People Operations Lead,135145.33,3.0,2018-03-25,True
+268,Kenneth Matthews,kenneth.matthews@company.com,Finance,Accountant,66565.39,3.2,2026-05-27,True
+269,Tracy Hernandez,tracy.hernandez@company.com,Engineering,Software Engineer,67516.25,2.1,2021-02-23,True
+270,Michael Arnold,michael.arnold@company.com,Product,Product Manager,151552.34,1.8,2021-03-15,True
+271,Stanley Morris,stanley.morris@company.com,Legal,Paralegal,53297.94,2.9,2017-02-25,True
+272,Heidi Armstrong,heidi.armstrong@company.com,Operations,Operations Analyst,76247.38,1.6,2017-08-31,True
+273,Kimberly Williams,kimberly.williams@company.com,Customer Support,Support Specialist,69127.99,2.5,2023-07-02,True
+274,Janet Shepherd,janet.shepherd@company.com,Marketing,SEO Analyst,78458.04,1.5,2019-05-29,True
+275,Elizabeth Hoover,elizabeth.hoover@company.com,HR,Recruiter,55976.08,4.0,2026-03-13,True
+276,Tyler Johnson,tyler.johnson@company.com,Engineering,Engineering Manager,121882.01,1.9,2020-09-25,True
+277,Brittany Kane,brittany.kane@company.com,IT,Systems Administrator,47217.16,4.7,2024-12-23,True
+278,Scott Fox,scott.fox@company.com,Sales,Account Executive,50825.44,1.5,2020-03-19,True
+279,Jennifer Ortiz,jennifer.ortiz@company.com,IT,Systems Administrator,58287.43,1.8,2022-06-22,True
+280,Eric Harrison,eric.harrison@company.com,Engineering,Software Engineer,91199.94,1.7,2026-01-23,True
+281,Matthew Schwartz,matthew.schwartz@company.com,Customer Support,Support Team Lead,147365.83,2.7,2022-06-02,False
+282,Melissa Phelps,melissa.phelps@company.com,Finance,Financial Analyst,88145.04,4.1,2024-10-22,True
+283,Norman Stewart,norman.stewart@company.com,Sales,Sales Manager,137300.69,4.3,2023-03-16,True
+284,Katherine Brennan,katherine.brennan@company.com,Legal,Compliance Officer,83952.08,4.3,2015-05-30,False
+285,Casey Welch,casey.welch@company.com,Legal,Legal Counsel,71047.73,4.3,2025-07-06,True
+286,Wendy Francis,wendy.francis@company.com,Customer Support,Support Team Lead,135769.18,5.0,2019-12-15,True
+287,Corey Schultz,corey.schultz@company.com,HR,HR Generalist,50722.22,4.5,2024-12-16,False
+288,Scott Benson,scott.benson@company.com,Customer Support,Support Team Lead,116223.75,2.8,2025-04-24,True
+289,Brandon Flynn,brandon.flynn@company.com,Legal,Paralegal,94211.71,3.2,2018-05-08,True
+290,Nicholas Thomas,nicholas.thomas@company.com,Product,Product Analyst,89034.44,4.0,2021-01-23,True
+291,Ashlee Sparks,ashlee.sparks@company.com,IT,IT Support Specialist,81364.23,2.6,2016-12-09,True
+292,Christian Pitts,christian.pitts@company.com,HR,HR Manager,132295.79,4.0,2022-01-27,True
+293,John Durham,john.durham@company.com,Legal,Paralegal,66270.65,4.5,2016-08-19,True
+294,Steven King,steven.king@company.com,Operations,Operations Manager,141973.47,4.3,2017-11-30,False
+295,Albert Ballard,albert.ballard@company.com,Operations,Operations Manager,135654.3,4.1,2025-04-15,True
+296,Erica Moore,erica.moore@company.com,Sales,Account Executive,66043.97,1.7,2020-01-16,True
+297,Michael Matthews,michael.matthews@company.com,Customer Support,Support Team Lead,129142.72,3.5,2022-04-17,True
+298,Roger Wright,roger.wright@company.com,Legal,Paralegal,78318.18,1.8,2024-08-25,True
+299,James Cruz,james.cruz@company.com,Customer Support,Support Team Lead,125719.27,2.5,2020-07-07,True
+300,John Armstrong,john.armstrong@company.com,Sales,Account Executive,80532.36,4.7,2021-07-24,True
+301,Victoria Phillips,victoria.phillips@company.com,HR,People Operations Lead,120728.52,3.6,2026-03-01,True
+302,Dominique Hill,dominique.hill@company.com,Legal,Legal Counsel,47714.57,1.8,2021-06-17,True
+303,Gina Garner,gina.garner@company.com,Legal,Legal Counsel,85035.19,4.0,2015-07-24,True
+304,Catherine Crawford,catherine.crawford@company.com,HR,HR Manager,152568.1,4.0,2025-04-27,True
+305,Justin Lindsey,justin.lindsey@company.com,Marketing,Marketing Manager,135437.79,1.9,2021-12-05,True
+306,Michael Fields,michael.fields@company.com,Marketing,Content Strategist,65788.52,3.4,2022-02-01,True
+307,Erica Le,erica.le@company.com,Product,Product Manager,140597.42,1.8,2022-07-11,True
+308,Mary Fuller,mary.fuller@company.com,Legal,Compliance Officer,88074.94,4.4,2025-04-24,True
+309,Debbie Parker,debbie.parker@company.com,Customer Support,Customer Success Manager,113708.25,3.1,2020-01-12,True
+310,Bethany Oconnor,bethany.oconnor@company.com,Marketing,Content Strategist,53652.37,4.7,2016-01-11,False
+311,Kenneth Burgess,kenneth.burgess@company.com,Engineering,Senior Engineer,107164.98,2.1,2017-01-02,True
+312,David Ryan,david.ryan@company.com,Finance,Finance Manager,157374.16,3.3,2026-02-02,True
+313,Alyssa Mcintyre,alyssa.mcintyre@company.com,Engineering,Engineering Manager,119815.1,4.8,2024-06-24,True
+314,Jonathan Summers,jonathan.summers@company.com,HR,HR Generalist,56836.17,3.5,2020-07-01,True
+315,Lindsay Francis,lindsay.francis@company.com,IT,IT Manager,155100.04,2.7,2018-11-13,True
+316,Darius Mccarty,darius.mccarty@company.com,Sales,Sales Representative,45909.24,3.7,2016-08-09,True
+317,Tammy Dalton,tammy.dalton@company.com,Finance,Controller,54960.76,3.7,2023-04-08,True
+318,Tina Coffey,tina.coffey@company.com,HR,People Operations Lead,122243.9,4.3,2024-03-08,True
+319,Michael Gibbs,michael.gibbs@company.com,Legal,Legal Counsel,48161.61,3.0,2015-02-28,True
+320,Amanda Gibson,amanda.gibson@company.com,Customer Support,Customer Success Manager,117183.43,4.5,2022-09-06,True
+321,Emily Richards,emily.richards@company.com,Customer Support,Support Team Lead,116538.31,2.8,2024-05-21,True
+322,Shelby Rodriguez,shelby.rodriguez@company.com,Customer Support,Support Specialist,78994.18,2.4,2017-09-01,True
+323,Angel Henson,angel.henson@company.com,Engineering,Software Engineer,93361.55,4.5,2021-05-29,True
+324,Rose Walker,rose.walker@company.com,Marketing,Marketing Manager,156687.58,4.0,2015-09-21,True
+325,Madison Blankenship,madison.blankenship@company.com,Marketing,SEO Analyst,94879.08,3.1,2018-06-13,True
+326,Ricky Taylor,ricky.taylor@company.com,Legal,Legal Counsel,63904.66,3.3,2025-10-19,True
+327,Kevin Vasquez,kevin.vasquez@company.com,Finance,Finance Manager,112432.91,2.5,2016-02-10,True
+328,Paige Taylor,paige.taylor@company.com,Legal,Paralegal,61943.45,3.0,2020-03-06,True
+329,Ellen Paul,ellen.paul@company.com,Customer Support,Support Team Lead,128296.87,2.9,2025-10-18,True
+330,Robert Newton,robert.newton@company.com,Finance,Finance Manager,137661.15,1.8,2016-10-06,True
+331,Robert Garcia,robert.garcia@company.com,Product,Product Analyst,89759.34,3.7,2020-08-02,True
+332,Ricky Lynn,ricky.lynn@company.com,Marketing,Marketing Specialist,76817.11,4.3,2015-05-17,True
+333,Mitchell Ramos,mitchell.ramos@company.com,Customer Support,Support Specialist,70971.74,3.3,2025-11-06,True
+334,Melissa Garcia,melissa.garcia@company.com,Sales,Sales Representative,59271.84,4.3,2022-10-29,True
+335,Amy Levine,amy.levine@company.com,Marketing,Content Strategist,92941.06,2.6,2019-02-04,True
+336,Raymond Lopez,raymond.lopez@company.com,IT,IT Manager,152130.1,3.6,2016-05-24,True
+337,Melanie Gibson,melanie.gibson@company.com,Product,UX Researcher,86262.19,2.5,2022-07-26,True
+338,Darlene Harper,darlene.harper@company.com,Customer Support,Support Team Lead,143690.32,4.9,2015-03-31,True
+339,Kristin Sanchez,kristin.sanchez@company.com,Sales,Sales Director,168587.13,3.8,2016-06-08,True
+340,Anne Jones,anne.jones@company.com,IT,IT Manager,121377.16,1.7,2023-09-25,True
+341,Jamie Robinson,jamie.robinson@company.com,Product,UX Researcher,69433.27,3.9,2024-12-04,False
+342,Mark Hernandez,mark.hernandez@company.com,Engineering,Senior Engineer,95757.49,2.6,2025-04-12,True
+343,Aaron Garrison,aaron.garrison@company.com,Finance,Controller,91184.53,4.1,2016-08-26,False
+344,David King,david.king@company.com,Marketing,Content Strategist,94943.69,3.2,2016-12-28,True
+345,Donna Johnson,donna.johnson@company.com,Marketing,SEO Analyst,92363.72,2.7,2015-03-03,True
+346,Kristy Young,kristy.young@company.com,HR,People Operations Lead,119613.21,2.4,2018-09-11,True
+347,Grant Williams,grant.williams@company.com,Finance,Finance Manager,148558.71,4.0,2023-06-20,True
+348,Alicia Reese,alicia.reese@company.com,Legal,Paralegal,75464.1,4.8,2020-06-08,True
+349,Kimberly Palmer,kimberly.palmer@company.com,HR,HR Manager,116093.71,3.9,2016-03-30,True
+350,William Dougherty,william.dougherty@company.com,Operations,Operations Manager,157730.44,4.3,2015-06-30,True
+351,Krista Camacho,krista.camacho@company.com,HR,HR Generalist,92720.29,3.8,2020-12-13,True
+352,Stephen Maynard,stephen.maynard@company.com,Finance,Accountant,92990.72,3.9,2015-09-11,True
+353,Timothy Morales,timothy.morales@company.com,IT,IT Manager,139341.52,2.3,2022-10-31,True
+354,Tracy Browning,tracy.browning@company.com,Product,Product Manager,141897.23,1.7,2015-11-03,True
+355,Christopher Franklin,christopher.franklin@company.com,Legal,Legal Counsel,45103.63,3.4,2015-10-01,True
+356,Joshua Schultz,joshua.schultz@company.com,Operations,Logistics Coordinator,93050.96,4.6,2021-04-05,True
+357,Mark Vang,mark.vang@company.com,Finance,Finance Manager,126058.39,3.8,2021-01-20,True
+358,Shawn Jacobs,shawn.jacobs@company.com,Engineering,Senior Engineer,116406.09,4.0,2016-02-18,True
+359,Jacqueline Farrell,jacqueline.farrell@company.com,Marketing,SEO Analyst,91467.35,2.1,2022-06-06,True
+360,Kayla Le,kayla.le@company.com,Operations,Operations Manager,119315.58,4.1,2017-06-15,True
+361,Shannon Perez,shannon.perez@company.com,HR,HR Generalist,50967.84,3.6,2018-11-14,True
+362,Shawn Perry,shawn.perry@company.com,Customer Support,Support Team Lead,132717.45,3.7,2016-02-01,True
+363,Ronald Ortega,ronald.ortega@company.com,Marketing,SEO Analyst,73185.11,4.3,2019-04-10,True
+364,Elijah Leblanc,elijah.leblanc@company.com,Legal,Compliance Officer,86557.95,1.5,2015-10-07,True
+365,Marie Davis,marie.davis@company.com,HR,Recruiter,57219.09,3.7,2016-02-07,True
+366,Joanne Cain,joanne.cain@company.com,Operations,Logistics Coordinator,74837.8,2.9,2021-05-08,True
+367,Brenda Hoffman,brenda.hoffman@company.com,Marketing,SEO Analyst,74708.05,2.4,2018-10-06,True
+368,David Gomez,david.gomez@company.com,Finance,Controller,93621.04,2.6,2022-08-05,True
+369,Karen Parrish,karen.parrish@company.com,Sales,Sales Manager,142684.17,3.9,2023-03-26,False
+370,Tanya Burke,tanya.burke@company.com,Engineering,DevOps Engineer,69791.5,3.9,2019-01-06,True
+371,Becky Lewis,becky.lewis@company.com,HR,HR Generalist,76026.32,2.3,2022-06-30,True
+372,Jeffrey Rodriguez,jeffrey.rodriguez@company.com,Legal,Legal Counsel,87432.05,3.6,2024-08-25,True
+373,Michael Farmer,michael.farmer@company.com,Product,Product Analyst,87720.52,4.3,2021-07-21,True
+374,Lindsay Bruce,lindsay.bruce@company.com,Finance,Financial Analyst,80765.2,3.3,2026-02-14,True
+375,Loretta Austin,loretta.austin@company.com,IT,IT Support Specialist,66852.74,3.4,2022-05-03,True
+376,Anthony Hickman,anthony.hickman@company.com,IT,IT Manager,117492.62,2.6,2024-06-20,True
+377,Joseph White,joseph.white@company.com,Engineering,Senior Engineer,123676.72,3.2,2023-01-08,True
+378,Kyle Morgan,kyle.morgan@company.com,Legal,Legal Counsel,68958.33,3.0,2015-01-26,True
+379,Molly Knight,molly.knight@company.com,Product,Product Analyst,85183.03,2.6,2019-07-29,False
+380,Donald Schultz,donald.schultz@company.com,HR,HR Generalist,56566.23,1.7,2015-05-08,True
+381,Julie Lewis,julie.lewis@company.com,Engineering,Software Engineer,64722.74,3.2,2019-10-17,True
+382,Matthew Wood,matthew.wood@company.com,Marketing,Content Strategist,76233.83,4.6,2023-03-28,True
+383,Kimberly Bradley,kimberly.bradley@company.com,Operations,Operations Manager,114012.5,4.9,2015-12-21,True
+384,Brian Moore,brian.moore@company.com,Marketing,Marketing Manager,115931.66,5.0,2022-01-19,True
+385,Emily Nelson,emily.nelson@company.com,Marketing,Content Strategist,60123.59,4.9,2022-07-22,True
+386,Todd Ramos,todd.ramos@company.com,Product,Product Analyst,80958.01,4.4,2018-02-12,True
+387,Kari Wilson,kari.wilson@company.com,Customer Support,Support Specialist,73269.49,4.8,2019-11-28,True
+388,Justin Gregory,justin.gregory@company.com,Engineering,Software Engineer,83447.7,4.8,2020-07-21,True
+389,Elizabeth Williams,elizabeth.williams@company.com,Finance,Accountant,47017.93,1.6,2019-07-06,True
+390,Carol Smith,carol.smith@company.com,Sales,Account Executive,53045.31,2.3,2018-06-10,True
+391,Jason Taylor,jason.taylor@company.com,Sales,Account Executive,72024.85,4.7,2017-12-01,True
+392,Mark Smith,mark.smith@company.com,IT,IT Manager,148626.91,4.4,2023-07-12,True
+393,Gregory James,gregory.james@company.com,Marketing,Content Strategist,74015.03,1.7,2023-01-12,True
+394,Vincent Whitaker,vincent.whitaker@company.com,Marketing,SEO Analyst,81675.52,1.7,2024-03-15,True
+395,Charles Hensley,charles.hensley@company.com,Operations,Logistics Coordinator,74562.03,3.0,2015-06-26,True
+396,Andrew Morse,andrew.morse@company.com,Operations,Operations Analyst,87632.48,3.2,2024-11-03,True
+397,Barbara Berry,barbara.berry@company.com,HR,Recruiter,92442.24,3.5,2023-02-05,True
+398,Robert Wilson,robert.wilson@company.com,Product,UX Researcher,52768.38,2.4,2015-03-28,True
+399,Mark Solis,mark.solis@company.com,Engineering,DevOps Engineer,67773.92,4.0,2022-01-20,True
+400,Marilyn Gillespie,marilyn.gillespie@company.com,HR,People Operations Lead,143683.6,3.6,2016-01-03,True
+401,Megan Sanchez,megan.sanchez@company.com,Finance,Accountant,71266.67,4.7,2021-09-21,True
+402,Alexandria Foster,alexandria.foster@company.com,Sales,Account Executive,64241.55,1.9,2018-07-17,True
+403,Matthew Cook,matthew.cook@company.com,Legal,Legal Counsel,52932.64,2.3,2016-12-01,True
+404,William Wilson,william.wilson@company.com,HR,People Operations Lead,133312.52,3.8,2020-10-26,True
+405,Rebecca Bailey,rebecca.bailey@company.com,Customer Support,Customer Success Manager,154140.6,3.1,2023-04-21,True
+406,Lori Briggs,lori.briggs@company.com,Legal,Paralegal,52414.1,2.9,2017-09-12,True
+407,Dwayne Gonzalez,dwayne.gonzalez@company.com,Finance,Accountant,50215.48,4.8,2021-11-16,True
+408,Kathleen Rios,kathleen.rios@company.com,Operations,Operations Manager,117620.57,2.7,2017-01-08,True
+409,Kendra Snyder,kendra.snyder@company.com,Finance,Controller,72719.8,4.4,2023-08-12,True
+410,Kathleen Cole,kathleen.cole@company.com,Legal,Paralegal,59655.44,2.7,2025-07-19,True
+411,Anne Reid,anne.reid@company.com,Product,Product Analyst,70521.43,4.6,2022-02-16,True
+412,Michelle Burton,michelle.burton@company.com,Sales,Sales Representative,63903.76,3.8,2016-09-21,True
+413,Carlos Ramos,carlos.ramos@company.com,Operations,Operations Analyst,90276.34,2.3,2018-06-16,True
+414,Joshua Brown,joshua.brown@company.com,Sales,Account Executive,76196.02,3.7,2020-10-16,True
+415,Lance Hayes,lance.hayes@company.com,IT,Systems Administrator,65471.95,3.4,2015-08-26,True
+416,Marie Jones,marie.jones@company.com,Sales,Sales Manager,136786.91,2.5,2024-11-12,True
+417,Melissa Gilbert,melissa.gilbert@company.com,Operations,Operations Analyst,68210.49,1.8,2020-10-14,True
+418,Steven Spencer,steven.spencer@company.com,Finance,Finance Manager,150760.72,2.4,2024-01-15,True
+419,Paula Cole,paula.cole@company.com,Customer Support,Support Team Lead,132949.89,2.4,2024-03-30,True
+420,Denise Morris,denise.morris@company.com,HR,HR Generalist,46870.01,2.8,2020-06-05,True
+421,Edward Brown,edward.brown@company.com,Sales,Sales Representative,46653.72,4.5,2016-03-07,True
+422,Rachel Cooper,rachel.cooper@company.com,Customer Support,Customer Success Manager,158866.46,4.9,2023-02-25,True
+423,William Thompson,william.thompson@company.com,Sales,Account Executive,63025.46,3.9,2017-10-29,True
+424,Samuel Gonzales,samuel.gonzales@company.com,HR,HR Generalist,58688.57,2.5,2020-12-19,True
+425,Erik Watson,erik.watson@company.com,Sales,Account Executive,65469.74,2.2,2018-03-25,True
+426,Riley Morgan,riley.morgan@company.com,Operations,Operations Analyst,73978.31,3.5,2021-10-28,True
+427,Kristina Holland,kristina.holland@company.com,Operations,Logistics Coordinator,91895.77,2.7,2015-10-02,True
+428,Cody Gregory,cody.gregory@company.com,Marketing,Marketing Specialist,80023.79,4.9,2018-03-30,False
+429,Jennifer Douglas,jennifer.douglas@company.com,Operations,Operations Analyst,90160.24,2.7,2025-05-06,True
+430,Morgan Cook,morgan.cook@company.com,IT,Systems Administrator,65888.77,2.5,2021-08-26,True
+431,Donald Bailey,donald.bailey@company.com,Legal,Legal Counsel,81591.13,2.8,2026-01-17,True
+432,Holly Myers,holly.myers@company.com,IT,IT Manager,129003.64,4.2,2021-10-16,True
+433,Sharon Collins,sharon.collins@company.com,Finance,Financial Analyst,67461.14,2.0,2019-04-20,True
+434,Latasha Li,latasha.li@company.com,Marketing,SEO Analyst,74500.35,1.9,2022-08-25,False
+435,Maria Rodgers,maria.rodgers@company.com,HR,People Operations Lead,127995.87,2.4,2022-10-28,True
+436,Alicia Lucas,alicia.lucas@company.com,Marketing,SEO Analyst,78465.31,3.4,2019-11-01,True
+437,Michael Cox,michael.cox@company.com,Sales,Sales Representative,81626.59,3.6,2017-01-21,True
+438,Jason Meza,jason.meza@company.com,Operations,Operations Analyst,73755.42,2.9,2020-07-20,True
+439,Jeremy Taylor,jeremy.taylor@company.com,Product,Product Manager,138598.02,2.1,2015-11-18,True
+440,Megan Garcia,megan.garcia@company.com,Marketing,Marketing Manager,125056.56,3.2,2023-10-19,False
+441,Mary Stephenson,mary.stephenson@company.com,Operations,Operations Manager,131055.12,3.2,2015-06-07,True
+442,Matthew Miranda,matthew.miranda@company.com,HR,Recruiter,82814.19,2.2,2016-06-30,True
+443,Nicholas Martin,nicholas.martin@company.com,HR,HR Generalist,74966.52,3.7,2024-06-27,True
+444,Kellie Lamb,kellie.lamb@company.com,Customer Support,Support Team Lead,126736.81,4.4,2016-11-21,True
+445,Samuel Jenkins,samuel.jenkins@company.com,IT,IT Support Specialist,74013.06,3.6,2022-09-20,True
+446,John Wallace,john.wallace@company.com,Legal,Paralegal,64291.49,4.9,2018-04-02,True
+447,Kaitlyn Cole,kaitlyn.cole@company.com,Legal,Compliance Officer,51517.72,2.5,2021-02-04,True
+448,Kyle Stokes,kyle.stokes@company.com,Customer Support,Support Specialist,92962.01,2.2,2020-05-09,True
+449,Mary Richardson,mary.richardson@company.com,Marketing,Marketing Specialist,93590.14,3.1,2025-10-23,True
+450,Tracey Murray,tracey.murray@company.com,Legal,Paralegal,61379.31,4.3,2018-03-20,True
+451,Patrick Rose,patrick.rose@company.com,Legal,Legal Counsel,72260.64,3.8,2026-01-11,True
+452,Lisa Solis,lisa.solis@company.com,Operations,Operations Analyst,78472.0,3.6,2016-07-30,True
+453,John Davidson,john.davidson@company.com,Product,UX Researcher,81309.36,4.3,2024-12-23,True
+454,Angela Garcia,angela.garcia@company.com,Product,UX Researcher,47187.39,2.4,2024-08-27,True
+455,Melissa Mitchell,melissa.mitchell@company.com,Marketing,Marketing Specialist,81896.61,3.8,2023-09-17,True
+456,Joshua Whitehead,joshua.whitehead@company.com,Customer Support,Support Team Lead,115297.23,1.8,2016-09-06,True
+457,Samuel Potts,samuel.potts@company.com,Product,UX Researcher,53915.57,2.9,2017-07-14,True
+458,Shannon Bailey,shannon.bailey@company.com,IT,IT Manager,135023.29,2.7,2015-04-22,False
+459,Brian Shaw,brian.shaw@company.com,Engineering,Engineering Manager,130798.77,4.9,2017-09-09,True
+460,Virginia Brooks,virginia.brooks@company.com,Marketing,Marketing Manager,125594.52,3.1,2015-04-28,True
+461,Sarah Combs,sarah.combs@company.com,Legal,Paralegal,67928.69,4.0,2022-06-02,True
+462,Lacey Taylor,lacey.taylor@company.com,Engineering,Engineering Manager,112234.15,4.0,2018-04-11,False
+463,Maria Horton,maria.horton@company.com,Customer Support,Customer Success Manager,115468.13,4.3,2016-08-01,True
+464,Janice West,janice.west@company.com,Finance,Accountant,51619.79,3.0,2015-01-22,True
+465,Christian Scott,christian.scott@company.com,Operations,Logistics Coordinator,70533.55,3.7,2024-07-12,True
+466,Ana Acosta,ana.acosta@company.com,Sales,Account Executive,82766.09,2.9,2021-01-09,True
+467,Daniel Roberts,daniel.roberts@company.com,Finance,Finance Manager,147616.27,4.3,2018-06-09,False
+468,Brandon Barnes,brandon.barnes@company.com,Engineering,Senior Engineer,109631.72,2.2,2024-01-23,True
+469,Stephen Rodriguez,stephen.rodriguez@company.com,Legal,Compliance Officer,82909.12,3.6,2025-05-01,True
+470,Candice Smith,candice.smith@company.com,Customer Support,Support Team Lead,152275.89,3.7,2020-11-18,True
+471,John Thomas,john.thomas@company.com,HR,HR Generalist,51263.71,2.3,2019-11-25,True
+472,Christina Allen,christina.allen@company.com,Customer Support,Customer Success Manager,117067.93,2.9,2019-10-03,True
+473,Elizabeth Miller,elizabeth.miller@company.com,IT,Systems Administrator,70572.61,3.7,2026-02-15,True
+474,Carlos Fox,carlos.fox@company.com,Marketing,Content Strategist,73665.04,2.2,2020-10-16,True
+475,Vanessa Spencer,vanessa.spencer@company.com,IT,IT Support Specialist,90965.67,4.8,2019-06-16,True
+476,Theodore Reid,theodore.reid@company.com,Finance,Controller,77274.03,3.2,2026-03-13,True
+477,Jon Smith,jon.smith@company.com,Legal,Paralegal,46653.41,1.6,2024-01-01,True
+478,Michael Quinn,michael.quinn@company.com,HR,HR Generalist,71745.3,2.5,2022-03-04,True
+479,Kelsey Moss,kelsey.moss@company.com,IT,IT Manager,148627.38,3.2,2018-10-18,True
+480,Bradley Payne,bradley.payne@company.com,IT,IT Support Specialist,73036.67,3.4,2024-04-14,True
+481,Gregory Maxwell,gregory.maxwell@company.com,Product,Product Manager,148000.21,3.0,2020-04-21,True
+482,Heather Welch,heather.welch@company.com,Operations,Operations Analyst,87079.66,3.8,2024-04-06,True
+483,Bryan Parsons,bryan.parsons@company.com,Sales,Sales Director,168397.07,4.5,2020-03-23,True
+484,Kelly Williams,kelly.williams@company.com,Engineering,Senior Engineer,103395.13,4.1,2017-04-11,True
+485,Bobby Mahoney,bobby.mahoney@company.com,IT,IT Manager,131408.35,3.7,2020-11-18,True
+486,Veronica Daniels,veronica.daniels@company.com,Finance,Financial Analyst,82102.23,3.4,2017-11-22,True
+487,Karen Lee,karen.lee@company.com,Marketing,Marketing Manager,158950.01,2.5,2019-01-28,True
+488,Kimberly Glenn,kimberly.glenn@company.com,Product,UX Researcher,47711.78,4.1,2018-10-15,True
+489,David Richardson,david.richardson@company.com,Sales,Sales Manager,153352.38,1.9,2025-02-25,True
+490,Julia Kline,julia.kline@company.com,Finance,Accountant,89854.45,4.2,2019-05-31,True
+491,Terri Crawford,terri.crawford@company.com,Legal,Legal Counsel,83834.38,2.8,2020-09-05,True
+492,Sandra Stone,sandra.stone@company.com,Engineering,DevOps Engineer,85841.11,4.6,2024-02-22,True
+493,Jessica Miller,jessica.miller@company.com,Legal,Paralegal,62378.16,4.5,2021-11-16,True
+494,Lynn Gardner,lynn.gardner@company.com,Legal,Compliance Officer,90503.19,4.3,2018-09-01,True
+495,Christopher Guerrero,christopher.guerrero@company.com,Operations,Operations Analyst,79841.45,2.6,2018-07-01,True
+496,Carrie Simmons,carrie.simmons@company.com,Product,UX Researcher,56322.84,3.2,2022-11-15,True
+497,Michael Williams,michael.williams@company.com,Sales,Sales Representative,57523.59,4.4,2024-12-06,False
+498,Michael Bolton,michael.bolton@company.com,Marketing,SEO Analyst,78695.54,5.0,2018-02-18,True
+499,Tina Gould,tina.gould@company.com,Marketing,Marketing Manager,117948.87,4.8,2015-11-09,True
+500,Dana Cox,dana.cox@company.com,Customer Support,Support Team Lead,114121.03,3.8,2024-02-22,True
